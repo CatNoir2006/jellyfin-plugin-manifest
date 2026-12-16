@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.4.8",
+                "changelog": "fix: Temp-Bereinigung durchsucht auch die Standardordner für Serien und Filme (#236)\n\nOhne konfigurierten Temp-Ordner legt TempFileHelper temporäre Dateien\nneben ihrem Ziel ab. Die Aufgabe \"Temporäre Dateien bereinigen\"\ndurchsuchte aber nur den Temp-Ordner, DefaultDownloadPath und die Pfade\neinzelner Abos - nicht die Standardordner für Serien und Filme (Abo und\nmanuell), in die Abos ohne eigenen Pfad schreiben (das ToDo im Code).\nReste eines abgebrochenen Downloads (*.mvdl-tmp, bei Videos ganze\nDateien) blieben dort dauerhaft liegen.\n\nEin nicht lesbarer Unterordner bricht die Suche außerdem nicht mehr ab.\nNeuer Test TempFileCleanupTests (schlägt ohne den Fix fehl).\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: CatNoir2006 <93994507+CatNoir2006@users.noreply.github.com>",
+                "timestamp": "2026-12-16T16:45:48Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.8.zip",
+                "checksum": "36b4fc368c5dbb80127aeb52297171c0",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.4.7",
                 "changelog": "Downloads nicht doppelt einreihen, solange sie noch warten (#231)\n\n* fix(#199): Downloads nicht doppelt einreihen, solange sie noch warten\n\nEin Job landet erst nach Abschluss in der Download-Historie. Die\nDuplikatprüfung eines Abo-Laufs sieht daher keine Jobs, die noch warten\noder laufen: ein zweiter Lauf desselben Abos (oder ein manueller Download\ndesselben Eintrags) reihte sie erneut ein, bei parallelen Downloads\nluden dann zwei Jobs dieselbe Datei.\n\nQueueJob reiht einen Job jetzt nicht ein, wenn für denselben Eintrag mit\ndenselben Zieldateien noch einer wartet oder läuft. Jobs desselben\nEintrags mit anderen Dateien (z.B. eine weitere Tonspur) bleiben\nerlaubt; nach Abschluss lässt sich der Eintrag wieder einreihen.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* test(#199): gleichzeitiges Einreihen desselben Downloads\n\nReiht denselben Download aus 8 Threads gleichzeitig ein (geplante Aufgabe\nund manueller Lauf zur selben Zeit). Ohne die Sperre in QueueJob schlägt\nder Test zuverlässig fehl (10 von 10 Läufen), mit Sperre nie.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: CatNoir2006 <93994507+CatNoir2006@users.noreply.github.com>",
                 "timestamp": "2026-12-16T16:40:10Z",
