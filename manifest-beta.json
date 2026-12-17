@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.4.14",
+                "changelog": "fix: abgerissene Downloads fortsetzen und nicht als fertig übernehmen (#223) (#227)\n\n* fix: abgerissene Downloads fortsetzen und nicht als fertig übernehmen\n\nReißt die Verbindung zu einer HTTP-Quelle ab, meldet ffmpeg\n\"Error during demuxing: Input/output error\", schließt die Datei mit dem\nbisher Geladenen ab - und beendet sich mit Exit-Code 0. Ein Film mit\n2 Stunden kam so mit 49 Minuten an und galt als fertig; ein späterer Lauf\nlädt ihn nie nach.\n\n- HTTP(S)-Quellen bekommen \"-reconnect 1 -reconnect_delay_max 30\":\n  ffmpeg setzt per Range-Anfrage an derselben Stelle wieder an.\n- Nach Video-Download und Tonspur-Extraktion wird die erreichte Zeit\n  (\"time=\" der letzten Fortschrittszeile) mit der Länge der Quelle\n  (\"Duration:\") verglichen. Fehlen mehr als 10 s bzw. 1 %, gilt der\n  Transfer als fehlgeschlagen; die temporäre Datei wird verworfen und der\n  nächste Lauf versucht es erneut. Ohne bekannte Länge (Livestream) keine\n  Prüfung.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* fix: hängende Verbindungen nicht unbegrenzt abwarten\n\nBleibt eine Verbindung offen, liefert aber keine Daten mehr, wartet ffmpeg\n(und ffprobe) unbegrenzt - im Test nach 300 s noch, nicht einmal SIGTERM\nbeendete es. Download, Abo-Lauf (Auflösungsprüfung) bzw. ein Platz in der\nWarteschlange hingen dann bis zum Neustart.\n\nExecuteFFmpegAsync setzt vor jede HTTP(S)-Eingabe -rw_timeout 30 s\n(FFmpegTransfer.WithReadTimeout); Downloads haben zusätzlich\n-reconnect_on_network_error und setzen danach an derselben Stelle wieder\nan. Nachgestellt mit einem Server, der bei 40 % stehen bleibt: Download\nnach 31 s vollständig (Range-Anfrage, 60 s von 60 s), ffprobe bricht ab\nstatt zu hängen.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: CatNoir2006 <93994507+CatNoir2006@users.noreply.github.com>",
+                "timestamp": "2026-12-17T16:26:20Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.14.zip",
+                "checksum": "e108620c8c865b54baef7099010e728d",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.4.13",
                 "changelog": "feat: Downloads robuster – ZDF-Ersatzserver und Livestream-Erkennung (#237) (#245)\n\nBündel 2 aus #237 (C2, C3):\n\n- C2: ZDF liefert dieselben Dateien über rodlzdf- und nrodlzdf-Server.\n  Ist eine Adresse ungültig, prüft der DownloadManager denselben Pfad auf\n  dem anderen Server und lädt von dort (ZdfMirrorHost).\n- C3: Vor einem ffmpeg-Download (Video, Tonspur) wird eine .m3u8 gelesen.\n  Fehlt #EXT-X-ENDLIST und ist sie nicht als VOD markiert, ist es ein\n  Livestream: der Job wird übersprungen (fehlgeschlagen, also nicht im\n  Verlauf) und beim nächsten Abo-Lauf erneut versucht, statt endlos\n  mitzuschneiden und die Warteschlange zu blockieren. Bei einer\n  Master-Playlist wird die erste Variante gelesen; ist die Playlist nicht\n  lesbar, wird normal geladen (HlsLiveStreamDetector).\n\nAndere Quellen als MediathekViewWeb: C2 fragt den zweiten ZDF-Server an,\nC3 liest die HLS-Playlist beim Sender (dieselben Server wie der\nDownload selbst).\n\nTests: ZdfMirrorHostTests, HlsLiveStreamDetectorTests, zwei neue\nDownloadManager-Tests. README ergänzt.\n\nCo-authored-by: Claude <noreply@anthropic.com>",
                 "timestamp": "2026-12-17T15:58:20Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-17T15:16:51Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.10.zip",
                 "checksum": "41c2f7e0121df7f5e27bf5f42b4b4172",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.4.9",
-                "changelog": "feat: Einrichtungs-Tour durch die echte Oberfläche statt Assistent (#242)\n\n* feat: Einrichtungs-Tour durch die echte Oberfläche statt Assistent\n\nDer Einrichtungs-Assistent (eigenes Overlay mit Formularen) wird durch\neine geführte Tour ersetzt: Sie wechselt in den passenden Tab, klappt den\nEinstellungs-Abschnitt auf, hebt das echte Feld hervor und erklärt es in\neiner Sprechblase. Die Felder bleiben dabei bedienbar.\n\n- Einstellungen: Abo- und manuelle Pfade, Zwischenspeicher, .strm,\n  Untertitel, Live-TV, Speichern (\"Speichern & weiter\")\n- Erstes Abo im echten Editor: Name, Suchanfragen, Speicherort,\n  Dry Run, Speichern (überspringbar)\n- Kurzer Rundgang durch Abos, Suche, Downloads und Logs\n- Startet wie bisher bei Neuinstallation automatisch (WizardCompleted)\n- Live-TV-Abschnitt zeigt jetzt, ob Zapp-Tuner/-Guide schon eingerichtet\n  sind, und verhindert doppeltes Hinzufügen\n- Kopfzeile der Abo-Verwaltung bricht auf schmalen Bildschirmen um\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* docs: Einrichtungs-Tour in README und AGENTS beschreiben\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com>",
-                "timestamp": "2026-12-17T15:13:07Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.9.zip",
-                "checksum": "891d7bafb7c227c831087a3742e44f06",
                 "targetAbi": "12.0.0.0"
             }
         ],
