@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.4.12",
+                "changelog": "feat: Plugin-Bild für die Plugin-Übersicht (#246)\n\nBisher zeigt Jellyfin in Katalog und Plugin-Übersicht nur den\nPuzzle-Platzhalter, weil das Manifest kein imageUrl enthält.\n\n- Images/mediathekviewdl.png (1280×720) plus SVG-Quelle\n- build.yaml: imageUrl (Standardfeld von JPRM, landet auch in meta.json)\n- Release- und Beta-Workflow übernehmen imageUrl ins Manifest\n\nJellyfin lädt das Bild beim nächsten Öffnen des Katalogs in den\nPlugin-Ordner, auch für schon installierte Versionen.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+                "timestamp": "2026-12-17T15:47:04Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.12.zip",
+                "checksum": "687cc252c8ac9d650a4d65399e2df345",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.4.11",
                 "changelog": "feat: Dateinamen & NFO – Sendedatum, Titel bereinigen, Zusatz, dreistellige Folgen (#237) (#244)\n\nBündel 1 aus #237 (D2, D3, D4, D7), nur MediathekViewWeb-Daten, keine\nanderen Quellen:\n\n- D7: Episoden-NFOs bekommen <aired> mit dem Sendedatum in deutscher Zeit\n  (BroadcastTime), damit eine Sendung kurz nach Mitternacht nicht den\n  Vortag bekommt. Filme nicht: ihr Sendedatum sagt nichts übers\n  Erscheinungsjahr.\n- D2: Abo-Einstellung \"Aus dem Titel entfernen\" (TitleRemovals): feste\n  Textteile werden nur aus dem NFO-Titel entfernt, samt Trennzeichen,\n  nur ganze Wörter; der Dateiname bleibt, wie der Sender ihn liefert.\n  Wirkt nicht bei \"Originaltitel beibehalten\".\n- D3: \"Zusatz am Dateinamen\" (FileNameSuffix): fester Text nur am\n  Dateinamen, nicht doppelt, wenn der Titel schon damit endet.\n- D4: \"Episodennummer dreistellig\" (ThreeDigitEpisodeNumbers),\n  standardmäßig aus.\n\nOberfläche im Abo-Editor (Reiter Metadaten), README ergänzt, Tests für\nalle vier Punkte.\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: CatNoir2006 <93994507+CatNoir2006@users.noreply.github.com>",
                 "timestamp": "2026-12-17T15:45:37Z",
@@ -33,20 +41,13 @@
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.8.zip",
                 "checksum": "36b4fc368c5dbb80127aeb52297171c0",
                 "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.4.7",
-                "changelog": "Downloads nicht doppelt einreihen, solange sie noch warten (#231)\n\n* fix(#199): Downloads nicht doppelt einreihen, solange sie noch warten\n\nEin Job landet erst nach Abschluss in der Download-Historie. Die\nDuplikatprüfung eines Abo-Laufs sieht daher keine Jobs, die noch warten\noder laufen: ein zweiter Lauf desselben Abos (oder ein manueller Download\ndesselben Eintrags) reihte sie erneut ein, bei parallelen Downloads\nluden dann zwei Jobs dieselbe Datei.\n\nQueueJob reiht einen Job jetzt nicht ein, wenn für denselben Eintrag mit\ndenselben Zieldateien noch einer wartet oder läuft. Jobs desselben\nEintrags mit anderen Dateien (z.B. eine weitere Tonspur) bleiben\nerlaubt; nach Abschluss lässt sich der Eintrag wieder einreihen.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* test(#199): gleichzeitiges Einreihen desselben Downloads\n\nReiht denselben Download aus 8 Threads gleichzeitig ein (geplante Aufgabe\nund manueller Lauf zur selben Zeit). Ohne die Sperre in QueueJob schlägt\nder Test zuverlässig fehl (10 von 10 Läufen), mit Sperre nie.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: CatNoir2006 <93994507+CatNoir2006@users.noreply.github.com>",
-                "timestamp": "2026-12-16T16:40:10Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.7.zip",
-                "checksum": "7e8381d2a3045592f9a5dc4a961aca8d",
-                "targetAbi": "12.0.0.0"
             }
         ],
         "category": "General",
         "name": "Mediathek Downloader",
         "description": "Mit dem Plugin kann man die Mediatheken der öffentlich-rechtlichen Sender in Deutschland durchsuchen und Inhalte herunterladen. Für die suche wird die MediathekViewWeb-API verwendet. Der Videos werden direkt über die Original-URLs der Sender heruntergeladen. Es können Abos anglegt werden um z.B. Serien automatisch herunterzuladen.\n",
         "owner": "CatNoir2006",
-        "overview": "Sucht und lädt Inhalte aus den Mediatheken über die MediathekViewWeb-API."
+        "overview": "Sucht und lädt Inhalte aus den Mediatheken über die MediathekViewWeb-API.",
+        "imageUrl": "https://raw.githubusercontent.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/master/Images/mediathekviewdl.png"
     }
 ]
