@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.4.15",
+                "changelog": "feat: Filter – Wochentage, Staffeln bei arte, eingebrannte Untertitel (#237) (#247)\n\nBündel 3 aus #237 (D5, D6, B5), nur MediathekViewWeb-Daten:\n\n- D5 (wie im Issue vorgeschlagen als Wochentags-Auswahl statt\n  \"Wochenende überspringen\"): neue Abo-Einstellung BroadcastWeekdays;\n  geladen wird nur, was an einem der gewählten Tage gesendet wurde\n  (deutsche Zeit). Keiner gewählt: alle Tage. Auswahl Mo–So im\n  Abo-Editor (Reiter Suche).\n- D6: MediathekView liefert arte-Serien ohne Staffel (\"... - (1/8)\" für\n  jede Staffel); Staffel und Folge kommen dann aus arte's Seitenadresse\n  (WebsiteUrl, \"...-staffel-3-1-8/\"), damit jede Staffel eigene Dateien\n  bekommt. Der Zähler \"(1/8)\" wird aus dem Titel entfernt.\n- B5: arte-Fassungen \"(mit Untertitel)\" / \"(Originalversion mit\n  Untertitel)\" werden übersprungen, wenn dieselbe Fassung ohne\n  eingebrannte Untertitel ebenfalls in den Ergebnissen steht. Dafür\n  werden die Suchergebnisse vor der Verarbeitung gesammelt.\n\nTests: BroadcastWeekdayTests, ArteEpisodeUrlTests,\nBurnedInSubtitleVariantsTests. README ergänzt.\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: CatNoir2006 <93994507+CatNoir2006@users.noreply.github.com>",
+                "timestamp": "2026-12-17T17:06:29Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.15.zip",
+                "checksum": "482ccb409fd4e494372d725fa84df2d3",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.4.14",
                 "changelog": "fix: abgerissene Downloads fortsetzen und nicht als fertig übernehmen (#223) (#227)\n\n* fix: abgerissene Downloads fortsetzen und nicht als fertig übernehmen\n\nReißt die Verbindung zu einer HTTP-Quelle ab, meldet ffmpeg\n\"Error during demuxing: Input/output error\", schließt die Datei mit dem\nbisher Geladenen ab - und beendet sich mit Exit-Code 0. Ein Film mit\n2 Stunden kam so mit 49 Minuten an und galt als fertig; ein späterer Lauf\nlädt ihn nie nach.\n\n- HTTP(S)-Quellen bekommen \"-reconnect 1 -reconnect_delay_max 30\":\n  ffmpeg setzt per Range-Anfrage an derselben Stelle wieder an.\n- Nach Video-Download und Tonspur-Extraktion wird die erreichte Zeit\n  (\"time=\" der letzten Fortschrittszeile) mit der Länge der Quelle\n  (\"Duration:\") verglichen. Fehlen mehr als 10 s bzw. 1 %, gilt der\n  Transfer als fehlgeschlagen; die temporäre Datei wird verworfen und der\n  nächste Lauf versucht es erneut. Ohne bekannte Länge (Livestream) keine\n  Prüfung.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* fix: hängende Verbindungen nicht unbegrenzt abwarten\n\nBleibt eine Verbindung offen, liefert aber keine Daten mehr, wartet ffmpeg\n(und ffprobe) unbegrenzt - im Test nach 300 s noch, nicht einmal SIGTERM\nbeendete es. Download, Abo-Lauf (Auflösungsprüfung) bzw. ein Platz in der\nWarteschlange hingen dann bis zum Neustart.\n\nExecuteFFmpegAsync setzt vor jede HTTP(S)-Eingabe -rw_timeout 30 s\n(FFmpegTransfer.WithReadTimeout); Downloads haben zusätzlich\n-reconnect_on_network_error und setzen danach an derselben Stelle wieder\nan. Nachgestellt mit einem Server, der bei 40 % stehen bleibt: Download\nnach 31 s vollständig (Range-Anfrage, 60 s von 60 s), ffprobe bricht ab\nstatt zu hängen.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: CatNoir2006 <93994507+CatNoir2006@users.noreply.github.com>",
                 "timestamp": "2026-12-17T16:26:20Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-17T15:45:37Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.11.zip",
                 "checksum": "4dec7bc32364c3d3551c068dcc196f74",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.4.10",
-                "changelog": "build(deps-dev): bump vite (#243)\n\nBumps the npm_and_yarn group with 1 update in the /Jellyfin.Plugin.MediathekViewDL/Configuration/Web/VueJS directory: [vite](https://github.com/vitejs/vite/tree/HEAD/packages/vite).\n\n\nUpdates `vite` from 8.3.5 to 8.4.4\n- [Release notes](https://github.com/vitejs/vite/releases)\n- [Changelog](https://github.com/vitejs/vite/blob/main/packages/vite/CHANGELOG.md)\n- [Commits](https://github.com/vitejs/vite/commits/v8.4.4/packages/vite)\n\n---\nupdated-dependencies:\n- dependency-name: vite\n  dependency-version: 8.4.4\n  dependency-type: direct:development\n  dependency-group: npm_and_yarn\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-                "timestamp": "2026-12-17T15:16:51Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.10.zip",
-                "checksum": "41c2f7e0121df7f5e27bf5f42b4b4172",
                 "targetAbi": "12.0.0.0"
             }
         ],
