@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.0",
+                "changelog": "Update version to 0.8.5.0 in build.yaml (#249)",
+                "timestamp": "2026-12-18T15:21:22Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.0.zip",
+                "checksum": "e90eda72662f7d3622721baf3580c581",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.4.16",
                 "changelog": "feat: Sprachauswahl pro Abo und Schalter für klare Sprache (#237) (#248)\n\n* feat: Sprachauswahl pro Abo und Schalter für klare Sprache (#237)\n\nBündel 4a aus #237 (A5, A10), nur MediathekViewWeb-Daten:\n\n- A5: neue Abo-Einstellung \"Nur diese Sprachen laden\"\n  (SelectedAudioLanguages, z.B. \"deu, eng\"; \"de\"/\"en\" und\n  bibliographische Codes werden auf ISO 639-2 abgebildet). Fassungen in\n  anderen Sprachen werden übersprungen, auch deutsche, wenn \"deu\" fehlt.\n  Leer: alle Sprachen wie bisher.\n- A10: neuer Schalter \"Versionen in klarer Sprache herunterladen\"\n  (AllowClearLanguage, standardmäßig aus), analog zu Audiodeskription.\n  Fassungen in klarer Sprache werden wie die Audiodeskription als\n  Tonspur \"Titel [KS].deu.mka\" abgelegt. Bisher wurden sie immer geladen,\n  aber unter demselben Namen wie die normale Fassung - die zweite galt\n  dann als schon vorhanden, oder die klare Sprache landete als Hauptvideo.\n\nTests: AudioLanguageListTests, Dateiname für klare Sprache, Filter im\nSubscriptionProcessor. README ergänzt.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* refactor: Sprachauswahl als Liste speichern, Aufteilen in der Oberfläche\n\nSelectedAudioLanguages ist jetzt eine Liste von Sprachcodes statt eines\nTextes, den der Server aufteilt. Der Abo-Editor teilt die Eingabe\n(Komma, Semikolon oder Leerzeichen) beim Speichern auf und zeigt die\nListe beim Öffnen wieder als \"deu, eng\" an. Der Server vereinheitlicht\nnur noch die einzelnen Codes (\"de\" -> \"deu\").\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* fix: Review zu klarer Sprache – Standardwert, Spurtitel, Hinweise\n\n- Einstellungen: \"Klare Sprache erlauben\" lässt sich unter den\n  Abo-Standardwerten setzen und wird gespeichert.\n- Tonspuren bekommen einen Titel (\"Audiodeskription\", \"Klare Sprache\"),\n  damit Jellyfin sie von der normalen deutschen Spur unterscheidet.\n- Hilfetext und README: OV ohne bekannte Sprache hat den Code \"und\";\n  klare Sprache ist jetzt standardmäßig aus (bisher immer geladen).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: CatNoir2006 <93994507+CatNoir2006@users.noreply.github.com>",
                 "timestamp": "2026-12-18T12:42:21Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-17T15:58:20Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.13.zip",
                 "checksum": "85cb5947ef50a124eafb2e2e68eb443b",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.4.12",
-                "changelog": "feat: Plugin-Bild für die Plugin-Übersicht (#246)\n\nBisher zeigt Jellyfin in Katalog und Plugin-Übersicht nur den\nPuzzle-Platzhalter, weil das Manifest kein imageUrl enthält.\n\n- Images/mediathekviewdl.png (1280×720) plus SVG-Quelle\n- build.yaml: imageUrl (Standardfeld von JPRM, landet auch in meta.json)\n- Release- und Beta-Workflow übernehmen imageUrl ins Manifest\n\nJellyfin lädt das Bild beim nächsten Öffnen des Katalogs in den\nPlugin-Ordner, auch für schon installierte Versionen.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
-                "timestamp": "2026-12-17T15:47:04Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.12.zip",
-                "checksum": "687cc252c8ac9d650a4d65399e2df345",
                 "targetAbi": "12.0.0.0"
             }
         ],
