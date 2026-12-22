@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.6",
+                "changelog": "fix: Fassungen einer Folge bei der Duplikaterkennung unterscheiden (#241) (#261)\n\nDie erweiterte Duplikaterkennung kannte nur die Folgennummer. Eine Datei\n\"S01E01 - Titel.eng.mka\" oder eine Fassung mit [AD], [DGS] oder [KS]\ngalt als die normale Folge, die dann nie geladen wurde, und umgekehrt.\n\n- LocalEpisodeCache führt Sprache, AD, DGS und KS im Schlüssel\n- LocalMediaScanner liest das Sprachkürzel, das ohne Dateiendung nie\n  erkannt wurde, dazu [DGS], [KS] und .und\n- zweistellige Kürzel (.de, .en) werden zu dreistelligen\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T09:55:42Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.6.zip",
+                "checksum": "42262753843b98c1aaf63e843f402cf5",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.5",
                 "changelog": "fix: Trailer mit Folgennummer nicht als Folge behandeln (#241) (#255)\n\n\"Trailer zur Folge 1159: Kleine Risse (S29/E29)\" galt als Folge 29 der\nStaffel 29: Der Trailer kam trotz \"Nur Serien herunterladen\", lag im\nSerienordner neben der echten Folge und verhinderte mit der erweiterten\nDuplikaterkennung ihren Download.\n\n- Bei Trailern liest der Parser nur noch die Staffel. Folgennummer und\n  absolute Nummer im Titel gehören zur beworbenen Folge.\n- \"Trailer.AT\" ist eine Serie und kein Trailer mehr.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8PqVZmbPzT31wHrGNT\n\nCo-authored-by: Claude Opus 5.6 <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T09:15:58Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T08:47:22Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.2.zip",
                 "checksum": "7029e8c7d7ac96f186eede4a1100f7ad",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.1",
-                "changelog": "fix: arte-Staffeln auch im manuellen Download (#241) (#253)\n\n\"Beforeigners - Mörderische Zeiten - Staffel 2 (1/6)\": Der Parser nimmt\ndie Staffel aus dem Titel, erkennt \"(1/6)\" aber nicht als Folge, und ohne\nFolge steht auch die Staffel nicht im Dateinamen. Staffel 1 und Staffel 2\nsollten so in dieselbe Datei; die zweite galt dann als schon vorhanden.\nAbos lesen Staffel und Folge seit #247 aus der Seitenadresse, der\nmanuelle Download tat es nicht.\n\n- VideoParserExtensions.ParseSingleItem liest für einzelne Einträge\n  Staffel und Folge aus der arte-Adresse. Der Teil vor \"(1/6)\" wird zum\n  Seriennamen, weil MediathekView alle arte-Serien unter dem Thema\n  \"Fernsehfilme und Serien - Serien\" führt. Direkt-Download, erweiterter\n  Download und die vorgeschlagenen Dateinamen nutzen es.\n- ArteEpisodeUrl.TryApply bündelt, was der Abo-Lauf schon konnte; an Abos\n  ändert sich nichts.\n\nVorher:  Fernsehfilme und Serien - Serien/\n         Beforeigners - Mörderische Zeiten - (1_6).mkv\nNachher: Beforeigners - Mörderische Zeiten/Staffel 2/\n         S02E01 - Beforeigners - Mörderische Zeiten.mkv\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8PqVZmbPzT31wHrGNT\n\nCo-authored-by: Claude Opus 5.6 <noreply@anthropic.com>",
-                "timestamp": "2026-12-21T22:46:50Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.1.zip",
-                "checksum": "a2ff66d934d9055bc37cd86d2e819d86",
                 "targetAbi": "12.0.0.0"
             }
         ],
