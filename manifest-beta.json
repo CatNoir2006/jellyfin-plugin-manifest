@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.13",
+                "changelog": "test: Golden-Tests für die Verarbeitungskette (#241) (#274)\n\n* test: Golden-Tests für die Verarbeitungskette (#241)\n\nSchritt 1 aus #241: Hält fest, was die heutige Kette aus echten\nMediathekView-Einträgen macht, damit die folgenden Umbauschritte ihr\nVerhalten nachweisbar nicht ändern.\n\n- 14 Szenarien mit 80 echten Einträgen (Staffel/Folge, absolute Nummern,\n  Datum im Titel, AD/DGS/klare Sprache, OV, arte-Staffeln, Trailer,\n  dieselbe Folge bei zwei Sendern), jeweils mit mehreren Abo-Einstellungen\n- geprüft werden Abo, manueller und erweiterter Download: Zielpfade,\n  Titel, Staffel/Folge, Sprache, Quelle und NFO\n- Eingabe ist die rohe API-Antwort, damit die Szenarien den Umbau der\n  internen Modelle unverändert überstehen\n- UPDATE_GOLDEN=1 schreibt die erwarteten Ergebnisse neu\n\nKein Produktivcode geändert.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* test: Golden-Tests um NFO-Felder und eingebettete Metadaten ergänzen (#241)\n\nSender, Beschreibung und Laufzeit der NFO sowie die eingebetteten\nMetadaten standen nicht in den erwarteten Dateien. Fehler dort wären bei\nden nächsten Umbauschritten unbemerkt geblieben. Ausgegeben werden jetzt\nalle Felder, auch solche, die später dazukommen.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T17:23:18Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.13.zip",
+                "checksum": "1be32107f7c60c99d07e964b08e2e1c0",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.12",
                 "changelog": "fix: Sprachkürzel in Dateinamen und Originalsprache einheitlich lesen (#269) (#272)\n\n* fix: Sprachkürzel in Dateinamen und Originalsprache einheitlich lesen (#241)\n\nZwei Buchstaben vor der Dateiendung sind bei fremden Dateien oft keine\nSprache: \"sd\" ist eine Auflösung, \"hr\" ein Sender. Solche Dateien gelten\nwieder als normale Fassung. Und mit \"en\" statt \"eng\" als Originalsprache\nerkannte das Plugin seine eigenen Dateien nicht wieder.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: eigene fremdsprachige Dateien nie für die deutsche Folge halten (#241)\n\nEine zweistellige Originalsprache, die nicht in der Liste stand, landete\nso im Dateinamen: \"Titel.is.mkv\". Der Scanner hielt das für keine\nSprache, und die deutsche Folge galt als vorhanden.\n\n- AudioLanguageList macht aus jedem zweistelligen Kürzel ein\n  dreistelliges und kennt alle bibliografischen Kürzel (\"ice\")\n- LocalMediaScanner liest auch bei .strm jedes zweistellige Kürzel\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T11:01:07Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T10:02:12Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.9.zip",
                 "checksum": "11e907979d4a80a3ed66a551edf57460",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.8",
-                "changelog": "fix: Trailer auch mit Datum im Titel nicht als Folge behandeln (#241) (#270)\n\n\"Datum an Titel anhängen\" machte aus einem Trailer wieder eine Folge. Und\neine Datei \"Folge 1159 - Trailer.deu.strm\" galt als Folge, weil die\nAusnahme für \"Trailer.AT\" jeden Punkt hinter \"Trailer\" umfasste.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T09:59:52Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.8.zip",
-                "checksum": "770502af3434750de0a0b3f2f853d1fd",
                 "targetAbi": "12.0.0.0"
             }
         ],
