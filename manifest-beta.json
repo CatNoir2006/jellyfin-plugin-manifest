@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.20",
+                "changelog": "fix: Sprache vor \"Originalfassung\" erkennen (#241) (#286)\n\n\"Ab 18! - Joe Boots (englische Originalfassung mit deutschen\nUntertiteln)\" galt als deutsche Fassung.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T21:16:56Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.20.zip",
+                "checksum": "af17711e6c175d3d0cf7db8ed4ef7b6b",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.19",
                 "changelog": "fix: Originalfassung auch neben der Folgennummer erkennen (#241) (#284)\n\n\"Kriminelle Machenschaften (OmU, 3/5)\" galt als deutsche Fassung.\nEbenso \"(Originalfassung mit Untertiteln)\" und \"(Original mit\nUntertiteln)\".\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T20:39:06Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T19:12:20Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.16.zip",
                 "checksum": "bd48d9b7475ece49bd7fc29183c8f8ab",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.15",
-                "changelog": "refactor: API-Modell auf Gruppen mit Fassungen umstellen (#241) (#278)\n\nSchritt 2 des Umbaus: Die Suche liefert Gruppen (eine Folge oder ein Film)\nmit einer oder mehreren Fassungen. MediathekView gruppiert noch nicht, daher\nwird jeder Eintrag zu einer Gruppe mit einer Fassung. Felder für Daten, die\nMediathekView künftig liefern könnte, sind vorbereitet und bleiben leer.\n\nAusschlüsse und Datumsbereich werden jetzt an einer Stelle angewendet\n(LocalSearchFilter) statt versteckt im Converter und im Client.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T18:16:28Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.15.zip",
-                "checksum": "5e6cbf2606d35101014ce9f51ba5f7fc",
                 "targetAbi": "12.0.0.0"
             }
         ],
