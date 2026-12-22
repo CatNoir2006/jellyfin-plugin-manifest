@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.8",
+                "changelog": "fix: Trailer auch mit Datum im Titel nicht als Folge behandeln (#241) (#270)\n\n\"Datum an Titel anhängen\" machte aus einem Trailer wieder eine Folge. Und\neine Datei \"Folge 1159 - Trailer.deu.strm\" galt als Folge, weil die\nAusnahme für \"Trailer.AT\" jeden Punkt hinter \"Trailer\" umfasste.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T09:59:52Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.8.zip",
+                "checksum": "770502af3434750de0a0b3f2f853d1fd",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.7",
                 "changelog": "fix: Seriennamen nur dort aus dem Titel streichen, wo er abgesetzt ist (#241) (#266)\n\nDer Parser strich den Abo-Namen auch mitten im Wort (\"Krauses Fest\" ->\n\"s Fest\") und mitten im Satz (\"Riverboat vom 11. Dezember\" -> \"vom 11.\nDezember\"). Sendungen ohne Folgennummer teilen sich den Filmordner,\ndeshalb bekamen verschiedene Sendungen dort denselben Pfad.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T09:58:27Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T09:13:25Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.4.zip",
                 "checksum": "da63fa712be623279266313cc3888734",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.3",
-                "changelog": "fix: Untertitel im manuellen Download nach ihrem Format benennen (#241) (#259)\n\nDer Dateiname endete immer auf .ttml, auch bei WebVTT. ParseSingleItem\nmerkt sich jetzt das Format des Untertitels, der geladen wird, und der\nDateiname richtet sich danach: im Direkt-Download, im erweiterten\nDownload und im Namensvorschlag des Dialogs.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T09:11:41Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.3.zip",
-                "checksum": "e444d5766ac57ff817347d84e1b1765b",
                 "targetAbi": "12.0.0.0"
             }
         ],
