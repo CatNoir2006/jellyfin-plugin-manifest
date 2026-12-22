@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.23",
+                "changelog": "fix: Nummer einer anderen Folge nicht übernehmen (#241) (#288)\n\n\"Interview zu Folge 448\" und \"Behind the Scenes zu Folge 461\" galten als\ndiese Folge. Bei der erweiterten Duplikaterkennung blockierten sie sogar\ndie echte. In Interviews zählt nur noch \"Folge N\" als eigene Nummer.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T21:58:54Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.23.zip",
+                "checksum": "10285f0118f7f835e8f5e86176f14164",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.22",
                 "changelog": "fix: X-Notation nicht mehr als Staffel und Folge lesen (#241) (#290)\n\nKein Sender nummeriert seine Folgen als \"1x05\". Das Muster traf nur\n\"3x3 Basketball\", \"4x100-Frauenstaffel\" und \"das kleine 1x1\", in\nDateinamen auch \"1920x1080\" und \"5.1 x264\".\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T21:57:23Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T20:39:06Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.19.zip",
                 "checksum": "4e089d6ffa19d9520934394895e340c2",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.18",
-                "changelog": "fix: nur Fassungen desselben Videos zusammenführen (#241) (#281)\n\nSteckt MediathekView oder eine Regel Folge, Trailer, Interview oder die\nzweite Hälfte in eine Gruppe, färbte das auf alle ab: Die Folge galt als\nTrailer, beide Hälften bekamen denselben Dateinamen. Sie bleiben jetzt\ngetrennt.\n\nStaffel und Folge gelten bei gleichrangigen Quellen als Paar. Aus\n\"Staffel 3\" und \"S02/E05\" wurde vorher S03E05.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T19:43:10Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.18.zip",
-                "checksum": "83fe0e601d54589476581fdeae6aac90",
                 "targetAbi": "12.0.0.0"
             }
         ],
