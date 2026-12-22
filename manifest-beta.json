@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.18",
+                "changelog": "fix: nur Fassungen desselben Videos zusammenführen (#241) (#281)\n\nSteckt MediathekView oder eine Regel Folge, Trailer, Interview oder die\nzweite Hälfte in eine Gruppe, färbte das auf alle ab: Die Folge galt als\nTrailer, beide Hälften bekamen denselben Dateinamen. Sie bleiben jetzt\ngetrennt.\n\nStaffel und Folge gelten bei gleichrangigen Quellen als Paar. Aus\n\"Staffel 3\" und \"S02/E05\" wurde vorher S03E05.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T19:43:10Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.18.zip",
+                "checksum": "83fe0e601d54589476581fdeae6aac90",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.17",
                 "changelog": "refactor: Stufe zum Zusammenführen von Gruppen (#241) (#280)\n\nSchritt 4 des Umbaus: Gruppen eines Abo-Laufs, die dieselbe Folge sind,\nwerden nach dem Anreichern zusammengeführt. Welche das sind, entscheiden\naustauschbare Regeln. Bisher gibt es nur eine: die Gruppen-ID von\nMediathekView. Die ist noch leer, daher ändert sich am Verhalten nichts.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T19:29:08Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T17:57:33Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.14.zip",
                 "checksum": "dec1f370d2467192f54286be6e092ae8",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.13",
-                "changelog": "test: Golden-Tests für die Verarbeitungskette (#241) (#274)\n\n* test: Golden-Tests für die Verarbeitungskette (#241)\n\nSchritt 1 aus #241: Hält fest, was die heutige Kette aus echten\nMediathekView-Einträgen macht, damit die folgenden Umbauschritte ihr\nVerhalten nachweisbar nicht ändern.\n\n- 14 Szenarien mit 80 echten Einträgen (Staffel/Folge, absolute Nummern,\n  Datum im Titel, AD/DGS/klare Sprache, OV, arte-Staffeln, Trailer,\n  dieselbe Folge bei zwei Sendern), jeweils mit mehreren Abo-Einstellungen\n- geprüft werden Abo, manueller und erweiterter Download: Zielpfade,\n  Titel, Staffel/Folge, Sprache, Quelle und NFO\n- Eingabe ist die rohe API-Antwort, damit die Szenarien den Umbau der\n  internen Modelle unverändert überstehen\n- UPDATE_GOLDEN=1 schreibt die erwarteten Ergebnisse neu\n\nKein Produktivcode geändert.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* test: Golden-Tests um NFO-Felder und eingebettete Metadaten ergänzen (#241)\n\nSender, Beschreibung und Laufzeit der NFO sowie die eingebetteten\nMetadaten standen nicht in den erwarteten Dateien. Fehler dort wären bei\nden nächsten Umbauschritten unbemerkt geblieben. Ausgegeben werden jetzt\nalle Felder, auch solche, die später dazukommen.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T17:23:18Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.13.zip",
-                "checksum": "1be32107f7c60c99d07e964b08e2e1c0",
                 "targetAbi": "12.0.0.0"
             }
         ],
