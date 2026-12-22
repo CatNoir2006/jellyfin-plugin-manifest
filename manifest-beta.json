@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.14",
+                "changelog": "fix: https-Adressen ohne den alten Port 80 bilden (#241) (#277)\n\nAus \"http://host/video.mp4\" wurde \"https://host:80/video.mp4\". Dort\nantwortet kein Server, diese Videos ließen sich also nicht laden.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T17:57:33Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.14.zip",
+                "checksum": "dec1f370d2467192f54286be6e092ae8",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.13",
                 "changelog": "test: Golden-Tests für die Verarbeitungskette (#241) (#274)\n\n* test: Golden-Tests für die Verarbeitungskette (#241)\n\nSchritt 1 aus #241: Hält fest, was die heutige Kette aus echten\nMediathekView-Einträgen macht, damit die folgenden Umbauschritte ihr\nVerhalten nachweisbar nicht ändern.\n\n- 14 Szenarien mit 80 echten Einträgen (Staffel/Folge, absolute Nummern,\n  Datum im Titel, AD/DGS/klare Sprache, OV, arte-Staffeln, Trailer,\n  dieselbe Folge bei zwei Sendern), jeweils mit mehreren Abo-Einstellungen\n- geprüft werden Abo, manueller und erweiterter Download: Zielpfade,\n  Titel, Staffel/Folge, Sprache, Quelle und NFO\n- Eingabe ist die rohe API-Antwort, damit die Szenarien den Umbau der\n  internen Modelle unverändert überstehen\n- UPDATE_GOLDEN=1 schreibt die erwarteten Ergebnisse neu\n\nKein Produktivcode geändert.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* test: Golden-Tests um NFO-Felder und eingebettete Metadaten ergänzen (#241)\n\nSender, Beschreibung und Laufzeit der NFO sowie die eingebetteten\nMetadaten standen nicht in den erwarteten Dateien. Fehler dort wären bei\nden nächsten Umbauschritten unbemerkt geblieben. Ausgegeben werden jetzt\nalle Felder, auch solche, die später dazukommen.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T17:23:18Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T10:21:07Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.10.zip",
                 "checksum": "1726199a4dcbd4e7228ad85289fc241f",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.9",
-                "changelog": "fix: Einträge ohne Dauer lassen die Suche nicht mehr scheitern (#241) (#265)\n\nMediathekView liefert die Dauer mancher Einträge als leeren Text, zum\nBeispiel bei Livestreams. Ein einziger davon machte die ganze Antwort\nunlesbar: Die Suche schlug fehl, und Abos fanden nichts.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T10:02:12Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.9.zip",
-                "checksum": "11e907979d4a80a3ed66a551edf57460",
                 "targetAbi": "12.0.0.0"
             }
         ],
