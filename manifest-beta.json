@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.3",
+                "changelog": "fix: Untertitel im manuellen Download nach ihrem Format benennen (#241) (#259)\n\nDer Dateiname endete immer auf .ttml, auch bei WebVTT. ParseSingleItem\nmerkt sich jetzt das Format des Untertitels, der geladen wird, und der\nDateiname richtet sich danach: im Direkt-Download, im erweiterten\nDownload und im Namensvorschlag des Dialogs.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T09:11:41Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.3.zip",
+                "checksum": "e444d5766ac57ff817347d84e1b1765b",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.2",
                 "changelog": "fix: beide Hälften geteilter Folgen speichern (#241) (#254)\n\nDas ZDF zeigt manche Folgen in zwei Hälften, beide mit derselben\nFolgennummer: \"Der Weg zurück (1)\" und \"Der Weg zurück (2)\" sind S16/E08.\nDer Parser hielt \"(1)\" für eine absolute Nummer und nahm sie aus dem\nTitel; beide Hälften bekamen denselben Dateinamen. Die zweite galt damit\nals schon vorhanden, wurde nie geladen und stand trotzdem als erledigt im\nVerlauf.\n\n- VideoInfo.PartNumber hält den Teil fest, wenn Staffel und Folge bekannt\n  sind. Der Dateiname endet dann auf \" - part1\" bzw. \" - part2\"; Jellyfin\n  spielt die Hälften so als eine Folge ab. Titel und NFO bleiben gleich.\n- Die erweiterte Duplikaterkennung prüft die Hälften einzeln. Eine Datei\n  ohne Teil im Namen zählt weiter als ganze Folge.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8PqVZmbPzT31wHrGNT\n\nCo-authored-by: Claude Opus 5.6 <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T08:47:22Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-18T12:42:21Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.16.zip",
                 "checksum": "7b53597402e5db0b48a468a105a3064a",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.4.15",
-                "changelog": "feat: Filter – Wochentage, Staffeln bei arte, eingebrannte Untertitel (#237) (#247)\n\nBündel 3 aus #237 (D5, D6, B5), nur MediathekViewWeb-Daten:\n\n- D5 (wie im Issue vorgeschlagen als Wochentags-Auswahl statt\n  \"Wochenende überspringen\"): neue Abo-Einstellung BroadcastWeekdays;\n  geladen wird nur, was an einem der gewählten Tage gesendet wurde\n  (deutsche Zeit). Keiner gewählt: alle Tage. Auswahl Mo–So im\n  Abo-Editor (Reiter Suche).\n- D6: MediathekView liefert arte-Serien ohne Staffel (\"... - (1/8)\" für\n  jede Staffel); Staffel und Folge kommen dann aus arte's Seitenadresse\n  (WebsiteUrl, \"...-staffel-3-1-8/\"), damit jede Staffel eigene Dateien\n  bekommt. Der Zähler \"(1/8)\" wird aus dem Titel entfernt.\n- B5: arte-Fassungen \"(mit Untertitel)\" / \"(Originalversion mit\n  Untertitel)\" werden übersprungen, wenn dieselbe Fassung ohne\n  eingebrannte Untertitel ebenfalls in den Ergebnissen steht. Dafür\n  werden die Suchergebnisse vor der Verarbeitung gesammelt.\n\nTests: BroadcastWeekdayTests, ArteEpisodeUrlTests,\nBurnedInSubtitleVariantsTests. README ergänzt.\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: CatNoir2006 <93994507+CatNoir2006@users.noreply.github.com>",
-                "timestamp": "2026-12-17T17:06:29Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.4.15.zip",
-                "checksum": "482ccb409fd4e494372d725fa84df2d3",
                 "targetAbi": "12.0.0.0"
             }
         ],
