@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.21",
+                "changelog": "fix: Interviews ohne Folgennummer immer als Extra behandeln (#282) (#283)\n\n* fix: Interviews ohne Folgennummer immer als Extra behandeln (#241)\n\n\"Datum an Titel anhängen\" machte jedes Interview zur Folge. Umgekehrt\nfehlte \"Das Interview (S01/E05)\", wenn Interviews ausgeschaltet waren.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: nur Staffel und Folge machen ein Interview zur Folge (#282)\n\nFremde Zahlen im Titel zählten mit: \"Interview zu Folge 448\" oder\n\"Interview mit Fred Zinnemann (1961)\" kamen auch an, wenn Interviews\nausgeschaltet waren. \"4x100 m\" gilt nicht mehr als Staffel 4, Folge 100.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T21:18:55Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.21.zip",
+                "checksum": "8f85056a90d0952e58cd65e77454e4bc",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.20",
                 "changelog": "fix: Sprache vor \"Originalfassung\" erkennen (#241) (#286)\n\n\"Ab 18! - Joe Boots (englische Originalfassung mit deutschen\nUntertiteln)\" galt als deutsche Fassung.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T21:16:56Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T19:29:08Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.17.zip",
                 "checksum": "b74de5ad8cafba2577eaebb8e239ed0b",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.16",
-                "changelog": "refactor: Fakten-Modell mit Quellenangabe und Anreicherern (#241) (#279)\n\nSchritt 3 des Umbaus: Was über eine Folge und ihre Fassungen bekannt ist,\nsteht jetzt in einem Fakten-Modell, unabhängig vom Abo. Jede Angabe nennt\nihre Quelle, abweichende Angaben anderer Quellen bleiben erhalten.\n\nQuellen sind der Titel (VideoParser), die Adresse bei arte und die noch\nleeren Felder von MediathekView. Weitere lassen sich als IEnricher ergänzen.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T19:12:20Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.16.zip",
-                "checksum": "bd48d9b7475ece49bd7fc29183c8f8ab",
                 "targetAbi": "12.0.0.0"
             }
         ],
