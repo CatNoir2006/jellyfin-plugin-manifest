@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.15",
+                "changelog": "refactor: API-Modell auf Gruppen mit Fassungen umstellen (#241) (#278)\n\nSchritt 2 des Umbaus: Die Suche liefert Gruppen (eine Folge oder ein Film)\nmit einer oder mehreren Fassungen. MediathekView gruppiert noch nicht, daher\nwird jeder Eintrag zu einer Gruppe mit einer Fassung. Felder für Daten, die\nMediathekView künftig liefern könnte, sind vorbereitet und bleiben leer.\n\nAusschlüsse und Datumsbereich werden jetzt an einer Stelle angewendet\n(LocalSearchFilter) statt versteckt im Converter und im Client.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-22T18:16:28Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.15.zip",
+                "checksum": "5e6cbf2606d35101014ce9f51ba5f7fc",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.14",
                 "changelog": "fix: https-Adressen ohne den alten Port 80 bilden (#241) (#277)\n\nAus \"http://host/video.mp4\" wurde \"https://host:80/video.mp4\". Dort\nantwortet kein Server, diese Videos ließen sich also nicht laden.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T17:57:33Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T10:22:24Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.11.zip",
                 "checksum": "761130f5ef2a889da7956d1d0c771758",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.10",
-                "changelog": "fix: Dateien mit absoluter Nummer bei der Duplikaterkennung erkennen (#241) (#267)\n\n\"005 - Titel.mkv\" nennt das Plugin selbst so, las die Nummer aber nicht\nzurück. Solche Nummern kommen mehrfach vor, etwa bei Doppelfolgen, bei\nFilmreihen unter \"Filme\" oder als Jahreszahl. Deshalb muss bei diesen\nDateien auch der Titel passen.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T10:21:07Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.10.zip",
-                "checksum": "1726199a4dcbd4e7228ad85289fc241f",
                 "targetAbi": "12.0.0.0"
             }
         ],
