@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.41",
+                "changelog": "fix: Backslash im User-Agent ausschließen (#241) (#325)\n\nAm Ende des Werts maskierte er auf Jellyfins Befehlszeile das schließende\nAnführungszeichen.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T17:34:35Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.41.zip",
+                "checksum": "1f9fa241a1bed00b3ed6cdff2ac89236",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.40",
                 "changelog": "test: wackeligen Test der Platzprüfung stabilisieren (#241) (#326)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T17:33:35Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T16:47:42Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.37.zip",
                 "checksum": "8544af39c46c6cd5d8af5395cae73cc8",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.36",
-                "changelog": "fix: Standardwert nehmen, wenn sich der User-Agent nicht senden lässt (#241) (#313)\n\nMit Umlauten oder Emojis scheiterte jede Anfrage und damit jeder Download.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T16:46:18Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.36.zip",
-                "checksum": "859f1803c06861ee576768d83c3f1868",
                 "targetAbi": "12.0.0.0"
             }
         ],
