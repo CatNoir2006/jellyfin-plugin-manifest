@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.34",
+                "changelog": "fix: eingestellten User-Agent für alle Anfragen an die Sender nutzen (#241) (#308)\n\nDie Einstellung war nie angeschlossen, FFmpeg meldete sich mit seiner\neigenen Kennung. Der ORF lehnt die ab, seine Videos ließen sich nicht laden.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T15:10:05Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.34.zip",
+                "checksum": "fa4789be1ad5019b25d9879c1f93e8a1",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.33",
                 "changelog": "feat: mindestfreien Speicherplatz auch bei Videos einhalten (#241) (#306)\n\nVor dem Download zählt die Größe des Videos mit, bei Streams aus der\nDatenrate geschätzt. Während des Downloads wird weiter geprüft, damit auch\nStreams ohne bekannte Größe die Platte nicht füllen.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T15:05:27Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T14:51:29Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.30.zip",
                 "checksum": "97a1cf7bc724812e14e37e21a0d337f2",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.29",
-                "changelog": "fix: Bibliotheksscan auch, wenn der letzte Download scheitert (#241) (#299)\n\nDer Scan startete nur, wenn der letzte Download erfolgreich war. Sonst\nblieben alle vorher geladenen Videos ungescannt. Außerdem wartet ein Test\nder Warteschlange jetzt richtig, er schlug in der CI manchmal fehl.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T12:50:35Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.29.zip",
-                "checksum": "fc13c6072eafa638f4e18a93b39b7c54",
                 "targetAbi": "12.0.0.0"
             }
         ],
