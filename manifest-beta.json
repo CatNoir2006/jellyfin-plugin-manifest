@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.40",
+                "changelog": "test: wackeligen Test der Platzprüfung stabilisieren (#241) (#326)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T17:33:35Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.40.zip",
+                "checksum": "73b0990ad69eb9a03929680b85346868",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.39",
                 "changelog": "fix: bei fast voller Platte alle Downloads sofort stoppen (#241) (#319)\n\nDie Wartezeit nach dem ersten Stopp galt auch dann, wenn kaum noch Platz\nfrei war.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T16:50:04Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T16:46:18Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.36.zip",
                 "checksum": "859f1803c06861ee576768d83c3f1868",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.35",
-                "changelog": "fix: alle Anfragen an die Sender über Jellyfins HTTP-Client schicken (#241) (#311)\n\nAntwortet eine von mehreren Adressen eines Servers nicht, hing die Anfrage\nbis zum Zeitlimit. Die Größenabfrage bekommt jetzt auch den User-Agent.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T16:45:10Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.35.zip",
-                "checksum": "6c8592f008584d369714553de0632b2d",
                 "targetAbi": "12.0.0.0"
             }
         ],
