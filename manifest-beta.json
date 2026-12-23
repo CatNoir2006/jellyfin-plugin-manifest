@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.31",
+                "changelog": "refactor: eine Fabrik für alle Downloads (#241) (#302)\n\nSchritt 7 des Umbaus: Abo, manueller und erweiterter Download bauen ihre\nAufträge jetzt an einer Stelle. Die Unterschiede stehen in einem\nEinstellungsobjekt, das leere Abo beim manuellen Download entfällt.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T14:57:46Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.31.zip",
+                "checksum": "322fe75bfb26ddc06f7a1edbb6330c46",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.30",
                 "changelog": "fix: Bibliotheksscan auch nach teilweise gelungenem Download (#241) (#301)\n\nScheiterte nur der Untertitel, blieb das gespeicherte Video ungescannt.\nJeder Statuswechsel läuft jetzt außerdem über dieselbe Sperre.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T14:51:29Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T12:45:15Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.27.zip",
                 "checksum": "8019aa07889a0b21401819ff92c300b2",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.26",
-                "changelog": "refactor: wirkungslose Einstellung für absolute Nummern entfernen (#241) (#294)\n\n\"Absolute Episodennummerierung erlauben\" hatte seit Februar keine\nWirkung: Folgen mit fortlaufender Nummer kamen immer durch. Das bleibt so,\nnur der Schalter ist weg.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T11:21:31Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.26.zip",
-                "checksum": "89b650863ad9600fd7fc11d08996dabd",
                 "targetAbi": "12.0.0.0"
             }
         ],
