@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.38",
+                "changelog": "fix: keinen Untertitel ohne Video speichern, wenn der Platz fehlt (#241) (#317)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T16:48:40Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.38.zip",
+                "checksum": "511d5005affdef0b66aca83c93b6fab7",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.37",
                 "changelog": "fix: User-Agent auch im virtuellen Kanal mitgeben (#241) (#315)\n\nJellyfins FFmpeg meldete sich beim Abspielen mit seiner eigenen Kennung,\ndie der ORF ablehnt.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T16:47:42Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T15:10:05Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.34.zip",
                 "checksum": "fa4789be1ad5019b25d9879c1f93e8a1",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.33",
-                "changelog": "feat: mindestfreien Speicherplatz auch bei Videos einhalten (#241) (#306)\n\nVor dem Download zählt die Größe des Videos mit, bei Streams aus der\nDatenrate geschätzt. Während des Downloads wird weiter geprüft, damit auch\nStreams ohne bekannte Größe die Platte nicht füllen.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T15:05:27Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.33.zip",
-                "checksum": "79777ab5e58ce25dddb8483b10250394",
                 "targetAbi": "12.0.0.0"
             }
         ],
