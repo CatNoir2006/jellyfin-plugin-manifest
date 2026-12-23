@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.24",
+                "changelog": "refactor: Abo-Regeln an einer Stelle anwenden (#241) (#293)\n\nSchritt 5 des Umbaus: Der DownloadPlanner entscheidet als einzige Stelle,\nwas ein Abo von einem Video will: ob es gespeichert wird (sonst mit\nGrund), als was, mit welchem Titel, welcher Nummer, welchem Dateityp und\nin welchem Ordner. Dateiname, NFO, Metadaten und der virtuelle Kanal\nlesen nur noch den fertigen, unveränderlichen Plan.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T11:14:37Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.24.zip",
+                "checksum": "8823c7118c66b74a7b53ce184eba02d7",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.23",
                 "changelog": "fix: Nummer einer anderen Folge nicht übernehmen (#241) (#288)\n\n\"Interview zu Folge 448\" und \"Behind the Scenes zu Folge 461\" galten als\ndiese Folge. Bei der erweiterten Duplikaterkennung blockierten sie sogar\ndie echte. In Interviews zählt nur noch \"Folge N\" als eigene Nummer.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-22T21:58:54Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T21:16:56Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.20.zip",
                 "checksum": "af17711e6c175d3d0cf7db8ed4ef7b6b",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.19",
-                "changelog": "fix: Originalfassung auch neben der Folgennummer erkennen (#241) (#284)\n\n\"Kriminelle Machenschaften (OmU, 3/5)\" galt als deutsche Fassung.\nEbenso \"(Originalfassung mit Untertiteln)\" und \"(Original mit\nUntertiteln)\".\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T20:39:06Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.19.zip",
-                "checksum": "4e089d6ffa19d9520934394895e340c2",
                 "targetAbi": "12.0.0.0"
             }
         ],
