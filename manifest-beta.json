@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.29",
+                "changelog": "fix: Bibliotheksscan auch, wenn der letzte Download scheitert (#241) (#299)\n\nDer Scan startete nur, wenn der letzte Download erfolgreich war. Sonst\nblieben alle vorher geladenen Videos ungescannt. Außerdem wartet ein Test\nder Warteschlange jetzt richtig, er schlug in der CI manchmal fehl.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T12:50:35Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.29.zip",
+                "checksum": "fc13c6072eafa638f4e18a93b39b7c54",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.28",
                 "changelog": "refactor: Duplikatprüfung ohne Nebenwirkungen (#241) (#297)\n\nSchritt 6 des Umbaus: Der DuplicateFinder sagt nur noch, welche Fassungen\nfehlen und welche schon da sind, mit Grund. In die Historie schreibt\nallein der echte Abo-Lauf. Vorher entstanden auch Einträge, wenn Jellyfin\neinen virtuellen Kanal einlas, und bei jedem Lauf neue, wenn das Abo die\nHistorie ignoriert.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T12:48:55Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T11:15:52Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.25.zip",
                 "checksum": "c15129b87a92d3673ce6f405b77b4a20",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.24",
-                "changelog": "refactor: Abo-Regeln an einer Stelle anwenden (#241) (#293)\n\nSchritt 5 des Umbaus: Der DownloadPlanner entscheidet als einzige Stelle,\nwas ein Abo von einem Video will: ob es gespeichert wird (sonst mit\nGrund), als was, mit welchem Titel, welcher Nummer, welchem Dateityp und\nin welchem Ordner. Dateiname, NFO, Metadaten und der virtuelle Kanal\nlesen nur noch den fertigen, unveränderlichen Plan.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T11:14:37Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.24.zip",
-                "checksum": "8823c7118c66b74a7b53ce184eba02d7",
                 "targetAbi": "12.0.0.0"
             }
         ],
