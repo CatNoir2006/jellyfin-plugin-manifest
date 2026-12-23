@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.32",
+                "changelog": "fix: freien Speicherplatz auch bei neuen Serien prüfen (#241) (#304)\n\nFehlten Serien- und Staffelordner, galt der Platz als unbekannt und der\nmanuelle Download startete trotzdem.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T15:01:14Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.32.zip",
+                "checksum": "e4b916924a5aa69ffeba340b0d2005d2",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.31",
                 "changelog": "refactor: eine Fabrik für alle Downloads (#241) (#302)\n\nSchritt 7 des Umbaus: Abo, manueller und erweiterter Download bauen ihre\nAufträge jetzt an einer Stelle. Die Unterschiede stehen in einem\nEinstellungsobjekt, das leere Abo beim manuellen Download entfällt.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T14:57:46Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T12:48:55Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.28.zip",
                 "checksum": "0b9d5e98f1ce8dfe38f18e803b54effb",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.27",
-                "changelog": "fix: Unterstriche in Dateinamen wie Leerzeichen lesen (#241) (#296)\n\nAus \"Trailer: X\" wird im Dateinamen \"Trailer_ X\". Dort fand der Parser\ndas Wort nicht, und die Datei blockierte die echte Folge. Ebenso bei\nInterviews, Outtakes, Audiodeskription und Gebärdensprache.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T12:45:15Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.27.zip",
-                "checksum": "8019aa07889a0b21401819ff92c300b2",
                 "targetAbi": "12.0.0.0"
             }
         ],
