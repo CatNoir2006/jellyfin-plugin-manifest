@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.35",
+                "changelog": "fix: alle Anfragen an die Sender über Jellyfins HTTP-Client schicken (#241) (#311)\n\nAntwortet eine von mehreren Adressen eines Servers nicht, hing die Anfrage\nbis zum Zeitlimit. Die Größenabfrage bekommt jetzt auch den User-Agent.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T16:45:10Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.35.zip",
+                "checksum": "6c8592f008584d369714553de0632b2d",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.34",
                 "changelog": "fix: eingestellten User-Agent für alle Anfragen an die Sender nutzen (#241) (#308)\n\nDie Einstellung war nie angeschlossen, FFmpeg meldete sich mit seiner\neigenen Kennung. Der ORF lehnt die ab, seine Videos ließen sich nicht laden.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T15:10:05Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T14:57:46Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.31.zip",
                 "checksum": "322fe75bfb26ddc06f7a1edbb6330c46",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.30",
-                "changelog": "fix: Bibliotheksscan auch nach teilweise gelungenem Download (#241) (#301)\n\nScheiterte nur der Untertitel, blieb das gespeicherte Video ungescannt.\nJeder Statuswechsel läuft jetzt außerdem über dieselbe Sperre.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T14:51:29Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.30.zip",
-                "checksum": "97a1cf7bc724812e14e37e21a0d337f2",
                 "targetAbi": "12.0.0.0"
             }
         ],
