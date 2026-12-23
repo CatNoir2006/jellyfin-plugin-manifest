@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.50",
+                "changelog": "refactor: Ergebnis des Downloads für Jellyfins Metadaten übernehmen (#241) (#336)\n\nSchritt 8, zweiter Teil. Titel und Nummern stehen jetzt in der Datei und\nwerden nicht mehr aus dem Sendertitel neu gedeutet.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T21:23:22Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.50.zip",
+                "checksum": "5797acdebc85339d54616ee1761339e5",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.49",
                 "changelog": "refactor: NFO, Historie und Bibliotheksscan an einer Stelle (#241) (#335)\n\nSchritt 8, erster Teil. Nach einem Abbruch werden schon gespeicherte\nDateien jetzt auch gescannt, eine gescheiterte NFO wird nachgeholt.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T21:20:52Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T21:14:44Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.46.zip",
                 "checksum": "47b43b8811dabecd24d00ae89be097e3",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.45",
-                "changelog": "docs: Schreibweise des Standard-User-Agents erklären (#241) (#329)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T21:13:24Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.45.zip",
-                "checksum": "2f9fcaf792c3988816936f3bbb5801c4",
                 "targetAbi": "12.0.0.0"
             }
         ],
