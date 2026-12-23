@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.43",
+                "changelog": "fix: angefangene Dateien unter Windows zuverlässig löschen (#241) (#322)\n\nNach einem Abbruch ist die Datei dort noch kurz gesperrt. Das Löschen wird\ndeshalb einige Sekunden lang wiederholt.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T17:38:24Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.43.zip",
+                "checksum": "6c9653c2df0b82edf8d4d6f644a0427f",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.42",
                 "changelog": "fix: Titel auch unter Last vollständig auswerten (#241) (#328)\n\nDie Muster wurden erst beim ersten Titel übersetzt, und diese Zeit zählte\nbeim Zeitlimit mit. Lief es ab, fehlten Staffel, Folge und Titel.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T17:37:28Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T16:50:04Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.39.zip",
                 "checksum": "e5f92432818f5a3629e13f06917fd267",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.38",
-                "changelog": "fix: keinen Untertitel ohne Video speichern, wenn der Platz fehlt (#241) (#317)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T16:48:40Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.38.zip",
-                "checksum": "511d5005affdef0b66aca83c93b6fab7",
                 "targetAbi": "12.0.0.0"
             }
         ],
