@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.49",
+                "changelog": "refactor: NFO, Historie und Bibliotheksscan an einer Stelle (#241) (#335)\n\nSchritt 8, erster Teil. Nach einem Abbruch werden schon gespeicherte\nDateien jetzt auch gescannt, eine gescheiterte NFO wird nachgeholt.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T21:20:52Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.49.zip",
+                "checksum": "31b82ad735797870329c1db6268cdccb",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.48",
                 "changelog": "fix: ein fehlerhaftes Abo hält die anderen nicht mehr auf (#241) (#334)\n\nEin unerwarteter Fehler beendete den ganzen Abo-Lauf. Dazu konnte auch das\nZeitlimit beim Entfernen von Titelteilen führen.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T21:17:52Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T21:13:24Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.45.zip",
                 "checksum": "2f9fcaf792c3988816936f3bbb5801c4",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.44",
-                "changelog": "fix: NFO schreiben, sobald die Hauptdatei da ist (#241) (#323)\n\nScheiterte der Untertitel dauerhaft, bekam das Video nie eine NFO.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T17:40:03Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.44.zip",
-                "checksum": "a3fcf673c8212caa497ed60c76bd3cf2",
                 "targetAbi": "12.0.0.0"
             }
         ],
