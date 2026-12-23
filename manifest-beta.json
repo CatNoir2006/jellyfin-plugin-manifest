@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.45",
+                "changelog": "docs: Schreibweise des Standard-User-Agents erklären (#241) (#329)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T21:13:24Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.45.zip",
+                "checksum": "2f9fcaf792c3988816936f3bbb5801c4",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.44",
                 "changelog": "fix: NFO schreiben, sobald die Hauptdatei da ist (#241) (#323)\n\nScheiterte der Untertitel dauerhaft, bekam das Video nie eine NFO.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T17:40:03Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T17:34:35Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.41.zip",
                 "checksum": "1f9fa241a1bed00b3ed6cdff2ac89236",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.40",
-                "changelog": "test: wackeligen Test der Platzprüfung stabilisieren (#241) (#326)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T17:33:35Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.40.zip",
-                "checksum": "73b0990ad69eb9a03929680b85346868",
                 "targetAbi": "12.0.0.0"
             }
         ],
