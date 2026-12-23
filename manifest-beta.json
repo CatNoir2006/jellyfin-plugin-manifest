@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.26",
+                "changelog": "refactor: wirkungslose Einstellung für absolute Nummern entfernen (#241) (#294)\n\n\"Absolute Episodennummerierung erlauben\" hatte seit Februar keine\nWirkung: Folgen mit fortlaufender Nummer kamen immer durch. Das bleibt so,\nnur der Schalter ist weg.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-23T11:21:31Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.26.zip",
+                "checksum": "89b650863ad9600fd7fc11d08996dabd",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.25",
                 "changelog": "fix: weitere Zahlen neben einer anderen Folge nicht übernehmen (#241) (#292)\n\n\"Behind the Scenes zu Folge 446 (2)\" galt als Folge 2, \"Outtakes | Folge\n1\" und \"Outtakes (1)\" als Folge 1. In Dateinamen wird \"Folge 82_ Titel\"\njetzt als Folge 82 erkannt.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-23T11:15:52Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-22T21:57:23Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.22.zip",
                 "checksum": "a26754498f10564e4284b016de73502f",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.21",
-                "changelog": "fix: Interviews ohne Folgennummer immer als Extra behandeln (#282) (#283)\n\n* fix: Interviews ohne Folgennummer immer als Extra behandeln (#241)\n\n\"Datum an Titel anhängen\" machte jedes Interview zur Folge. Umgekehrt\nfehlte \"Das Interview (S01/E05)\", wenn Interviews ausgeschaltet waren.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: nur Staffel und Folge machen ein Interview zur Folge (#282)\n\nFremde Zahlen im Titel zählten mit: \"Interview zu Folge 448\" oder\n\"Interview mit Fred Zinnemann (1961)\" kamen auch an, wenn Interviews\nausgeschaltet waren. \"4x100 m\" gilt nicht mehr als Staffel 4, Folge 100.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-22T21:18:55Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.21.zip",
-                "checksum": "8f85056a90d0952e58cd65e77454e4bc",
                 "targetAbi": "12.0.0.0"
             }
         ],
