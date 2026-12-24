@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.57",
+                "changelog": "test: zurückgesetzter Verlauf bleibt beim Abo-Lauf leer (#241) (#352)\n\nSetzt jemand während des Laufs den Verlauf eines Abos zurück, das nichts\nNeues gefunden hat, darf der Lauf den alten Zeitpunkt nicht\nwiederherstellen. Der Code machte das schon richtig, geprüft hat es\nbisher kein Test.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-24T17:10:33Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.57.zip",
+                "checksum": "e001601428912503c77a5904521f6bab",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.56",
                 "changelog": "fix: Suche hört an der Grenze von MediathekView auf (#241) (#351)\n\nMediathekView antwortet mit einem Fehler, sobald eine Seite über den\n10.000. Eintrag hinausgeht. Passte die Seitengröße nicht genau hinein,\nschlug die letzte Seite fehl und ihre Einträge fehlten. Sie wird jetzt\ngekürzt.\n\nMehr als 1000 Einträge schickt MediathekView nie auf einmal. Mit einer\nälteren, größeren Einstellung wurde trotzdem weitergeblättert, als wären\nalle gekommen. Jetzt gilt höchstens 1000.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-24T17:09:21Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-24T13:38:14Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.53.zip",
                 "checksum": "99b5fe8d4626d7f6f1441eb22bc294f5",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.52",
-                "changelog": "fix: leeres Video nicht als vollständig speichern (#241) (#342)\n\nBricht die Verbindung direkt nach dem Dateikopf ab, endet ffmpeg mit\nCode 0 und meldet zuletzt \"time=N/A\", \"time=-00:00:00.02\" oder\n\"time=00:00:00.00\". Die ersten beiden galten als \"nicht beurteilbar\", und\ndie leere Datei als fertig. Jetzt zählt die letzte Angabe: Ist die Länge\nder Quelle bekannt und nichts angekommen, war der Download unvollständig.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-24T13:37:06Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.52.zip",
-                "checksum": "0eef6f62ee6cd3aa68814f310be8ef18",
                 "targetAbi": "12.0.0.0"
             }
         ],
