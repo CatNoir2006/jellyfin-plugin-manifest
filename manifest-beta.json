@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.54",
+                "changelog": "fix: Abo-Lauf lädt jede Seite der Suche nur einmal (#241) (#344)\n\nAusgeschlossene Begriffe und Datumsgrenzen kennt MediathekView nicht, sie\nwerden erst auf das Ergebnis angewendet. Fehlten danach Einträge, blätterte\nder API-Client weiter, und der Abo-Lauf danach noch einmal über dieselben\nSeiten: 10 statt 4 Anfragen bei vier Seiten, 55 statt 10 bei zehn.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-24T13:40:19Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.54.zip",
+                "checksum": "e91b37e23f8c3abd775e393f0c8b2398",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.53",
                 "changelog": "fix: Einstellungen behalten, die während des Abo-Laufs gespeichert werden (#241) (#343)\n\nDer Abo-Lauf hat am Ende die Konfiguration zurückgeschrieben, mit der er\nangefangen hat. Alles, was der Nutzer währenddessen gespeichert hatte, war\ndanach weg. Jetzt übernimmt der Lauf nur noch seine Zeitpunkte in die\naktuelle Konfiguration.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-24T13:38:14Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T21:23:22Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.50.zip",
                 "checksum": "5797acdebc85339d54616ee1761339e5",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.49",
-                "changelog": "refactor: NFO, Historie und Bibliotheksscan an einer Stelle (#241) (#335)\n\nSchritt 8, erster Teil. Nach einem Abbruch werden schon gespeicherte\nDateien jetzt auch gescannt, eine gescheiterte NFO wird nachgeholt.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T21:20:52Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.49.zip",
-                "checksum": "31b82ad735797870329c1db6268cdccb",
                 "targetAbi": "12.0.0.0"
             }
         ],
