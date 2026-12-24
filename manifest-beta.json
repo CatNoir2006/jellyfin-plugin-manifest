@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.58",
+                "changelog": "fix: Der Ton im Video startet auch bei SRF (#241) (#354)\n\nSRF markiert die Tonspur seiner Streams nicht als Standard. Jellyfin\nnahm dann immer die zusätzliche Tonspur, auch die Audiodeskription.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-24T17:50:41Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.58.zip",
+                "checksum": "8ed44f08fb892184c9ba9611728a162b",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.57",
                 "changelog": "test: zurückgesetzter Verlauf bleibt beim Abo-Lauf leer (#241) (#352)\n\nSetzt jemand während des Laufs den Verlauf eines Abos zurück, das nichts\nNeues gefunden hat, darf der Lauf den alten Zeitpunkt nicht\nwiederherstellen. Der Code machte das schon richtig, geprüft hat es\nbisher kein Test.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-24T17:10:33Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-24T13:40:19Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.54.zip",
                 "checksum": "e91b37e23f8c3abd775e393f0c8b2398",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.53",
-                "changelog": "fix: Einstellungen behalten, die während des Abo-Laufs gespeichert werden (#241) (#343)\n\nDer Abo-Lauf hat am Ende die Konfiguration zurückgeschrieben, mit der er\nangefangen hat. Alles, was der Nutzer währenddessen gespeichert hatte, war\ndanach weg. Jetzt übernimmt der Lauf nur noch seine Zeitpunkte in die\naktuelle Konfiguration.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-24T13:38:14Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.53.zip",
-                "checksum": "99b5fe8d4626d7f6f1441eb22bc294f5",
                 "targetAbi": "12.0.0.0"
             }
         ],
