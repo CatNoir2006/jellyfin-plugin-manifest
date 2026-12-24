@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.56",
+                "changelog": "fix: Suche hört an der Grenze von MediathekView auf (#241) (#351)\n\nMediathekView antwortet mit einem Fehler, sobald eine Seite über den\n10.000. Eintrag hinausgeht. Passte die Seitengröße nicht genau hinein,\nschlug die letzte Seite fehl und ihre Einträge fehlten. Sie wird jetzt\ngekürzt.\n\nMehr als 1000 Einträge schickt MediathekView nie auf einmal. Mit einer\nälteren, größeren Einstellung wurde trotzdem weitergeblättert, als wären\nalle gekommen. Jetzt gilt höchstens 1000.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-24T17:09:21Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.56.zip",
+                "checksum": "c6c45551590c7956b8e93eaf603ea6a6",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.55",
                 "changelog": "feat: Suche liefert als Standard mehr Ergebnisse (#241) (#345)\n\n500 statt 50 Ergebnisse je Seite und 10 statt 5 Seiten. Das Eingabefeld\nnimmt jetzt bis zu 1000 Ergebnisse je Seite an, so viele wie MediathekView\nhöchstens liefert. Der virtuelle Kanal merkt sich entsprechend mehr\nEinträge, sonst wären sie gelistet, aber nicht abspielbar. Die Suche zeigt\ndie genaue Zahl der Ergebnisse statt \"50+\". Gespeicherte Einstellungen\nbleiben, wie sie sind.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-24T13:42:53Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-24T13:37:06Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.52.zip",
                 "checksum": "0eef6f62ee6cd3aa68814f310be8ef18",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.51",
-                "changelog": "fix: vollständige arte-Downloads nicht mehr verwerfen (#241) (#341)\n\nffmpeg 8.1 übernimmt bei Playlisten auch die Untertitelspur und meldet als\nerreichte Zeit die der Spur, die am weitesten zurückliegt. Endeten die\nUntertitel deutlich vor dem Video, sah der Download abgebrochen aus, wurde\nverworfen und beim nächsten Lauf wieder geladen. Die Untertitelspur bleibt\njetzt weg. Sind Untertitel eingeschaltet, lädt das Plugin sie als eigene\nDatei.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-24T13:36:07Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.51.zip",
-                "checksum": "11bd14a8a947ddb6f7b5f1f836caef70",
                 "targetAbi": "12.0.0.0"
             }
         ],
