@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.55",
+                "changelog": "feat: Suche liefert als Standard mehr Ergebnisse (#241) (#345)\n\n500 statt 50 Ergebnisse je Seite und 10 statt 5 Seiten. Das Eingabefeld\nnimmt jetzt bis zu 1000 Ergebnisse je Seite an, so viele wie MediathekView\nhöchstens liefert. Der virtuelle Kanal merkt sich entsprechend mehr\nEinträge, sonst wären sie gelistet, aber nicht abspielbar. Die Suche zeigt\ndie genaue Zahl der Ergebnisse statt \"50+\". Gespeicherte Einstellungen\nbleiben, wie sie sind.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-24T13:42:53Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.55.zip",
+                "checksum": "037c3a9847abf82151c06597df1262a7",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.54",
                 "changelog": "fix: Abo-Lauf lädt jede Seite der Suche nur einmal (#241) (#344)\n\nAusgeschlossene Begriffe und Datumsgrenzen kennt MediathekView nicht, sie\nwerden erst auf das Ergebnis angewendet. Fehlten danach Einträge, blätterte\nder API-Client weiter, und der Abo-Lauf danach noch einmal über dieselben\nSeiten: 10 statt 4 Anfragen bei vier Seiten, 55 statt 10 bei zehn.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-24T13:40:19Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-24T13:36:07Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.51.zip",
                 "checksum": "11bd14a8a947ddb6f7b5f1f836caef70",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.50",
-                "changelog": "refactor: Ergebnis des Downloads für Jellyfins Metadaten übernehmen (#241) (#336)\n\nSchritt 8, zweiter Teil. Titel und Nummern stehen jetzt in der Datei und\nwerden nicht mehr aus dem Sendertitel neu gedeutet.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T21:23:22Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.50.zip",
-                "checksum": "5797acdebc85339d54616ee1761339e5",
                 "targetAbi": "12.0.0.0"
             }
         ],
