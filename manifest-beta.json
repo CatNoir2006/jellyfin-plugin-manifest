@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.52",
+                "changelog": "fix: leeres Video nicht als vollständig speichern (#241) (#342)\n\nBricht die Verbindung direkt nach dem Dateikopf ab, endet ffmpeg mit\nCode 0 und meldet zuletzt \"time=N/A\", \"time=-00:00:00.02\" oder\n\"time=00:00:00.00\". Die ersten beiden galten als \"nicht beurteilbar\", und\ndie leere Datei als fertig. Jetzt zählt die letzte Angabe: Ist die Länge\nder Quelle bekannt und nichts angekommen, war der Download unvollständig.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-24T13:37:06Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.52.zip",
+                "checksum": "0eef6f62ee6cd3aa68814f310be8ef18",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.51",
                 "changelog": "fix: vollständige arte-Downloads nicht mehr verwerfen (#241) (#341)\n\nffmpeg 8.1 übernimmt bei Playlisten auch die Untertitelspur und meldet als\nerreichte Zeit die der Spur, die am weitesten zurückliegt. Endeten die\nUntertitel deutlich vor dem Video, sah der Download abgebrochen aus, wurde\nverworfen und beim nächsten Lauf wieder geladen. Die Untertitelspur bleibt\njetzt weg. Sind Untertitel eingeschaltet, lädt das Plugin sie als eigene\nDatei.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-24T13:36:07Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-23T21:17:52Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.48.zip",
                 "checksum": "871497070c456638cf51751d036e2854",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.47",
-                "changelog": "fix: NFO-Dateien nur vollständig speichern (#241) (#332)\n\nBei voller Platte oder einem Steuerzeichen in der Beschreibung blieb eine\nleere oder halbe Datei liegen, die nie ersetzt wurde.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-23T21:16:39Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.47.zip",
-                "checksum": "e0e5d2128224c4cbb73d4776224dd402",
                 "targetAbi": "12.0.0.0"
             }
         ],
