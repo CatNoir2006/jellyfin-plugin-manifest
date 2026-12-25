@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.67",
+                "changelog": "fix: Downloads nach Folge zusammenfassen (#363) (#364)\n\n* fix: Downloads nach Folge zusammenfassen (#241)\n\nAlle Folgen einer Serie können denselben Titel haben. In der Download-Liste,\nim Verlauf und im Protokoll der Abo-Läufe steht jetzt die Folgennummer\ndabei. Die Download-Liste zeigt eine Zeile je Folge mit allen Sprachen, und\nein neuer Versuch ersetzt den alten.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: Fassungen aller Sender stehen unter ihrer Folge (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-25T20:58:25Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.67.zip",
+                "checksum": "9c81f34cd20797cab27d9340d9b0ac63",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.66",
                 "changelog": "fix: Playlists von arte in der richtigen Auflösung (#241) (#362)\n\nEine Playlist von arte hat 432p, 720p und 1080p. Der Download nimmt jetzt\ndie Auflösung, die im Abo erlaubt ist, und beim Messen zählen alle. Im\nvirtuellen Kanal wandelt Jellyfin nicht mehr die kleinste um.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-25T20:57:23Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-25T11:13:06Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.63.zip",
                 "checksum": "e3d32a1584879fa36a3136f88b39722f",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.62",
-                "changelog": "refactor: Verlauf nach Folge, Fassung und Datei speichern (#241) (#356)\n\n* refactor: Verlauf nach Folge, Fassung und Datei speichern (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* revert: Projektdatei bleibt, wie sie war (#241)\n\nDie EF-Core-Pakete bleiben ausgeschlossen, sonst gibt es in Jellyfin zur\nLaufzeit Probleme. Für eine neue Migration wird die Datei nur kurz\ngeändert, das steht jetzt in der AGENTS.md.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-25T10:27:06Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.62.zip",
-                "checksum": "10ee9f9daa4ce5557e0b0fd4bda25702",
                 "targetAbi": "12.0.0.0"
             }
         ],
