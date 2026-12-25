@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.68",
+                "changelog": "fix: Spätere arte-Sprachen richten sich nach dem vorhandenen Video (#365) (#366)\n\n* fix: Spätere arte-Sprachen richten sich nach dem vorhandenen Video (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: Der deutsche Titel zählt, sobald arte ihn nennt (#241)\n\nDie deutsche Seite gibt es oft Tage vor dem deutschen Video. Hieß das\nerste Video wie auf der französischen Seite, kam später das ganze Video\nnoch einmal statt nur der Ton.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* test: Abos stehen fest, bevor der erste Lauf sie liest (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-25T23:31:25Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.68.zip",
+                "checksum": "13bbe726e81a8819209d9013c8ea3e1d",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.67",
                 "changelog": "fix: Downloads nach Folge zusammenfassen (#363) (#364)\n\n* fix: Downloads nach Folge zusammenfassen (#241)\n\nAlle Folgen einer Serie können denselben Titel haben. In der Download-Liste,\nim Verlauf und im Protokoll der Abo-Läufe steht jetzt die Folgennummer\ndabei. Die Download-Liste zeigt eine Zeile je Folge mit allen Sprachen, und\nein neuer Versuch ersetzt den alten.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: Fassungen aller Sender stehen unter ihrer Folge (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-25T20:58:25Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-25T12:32:23Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.64.zip",
                 "checksum": "085d48dceb0657a90c19acbe5756ca66",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.63",
-                "changelog": "feat: Abo-Läufe mit Fortschritt und Protokoll (#241) (#357)\n\n* feat: Abo-Läufe mit Fortschritt und Protokoll (#241)\n\nEin Abo-Lauf ist jetzt ein eigenes Objekt: Zustand, Fortschritt und zu jedem\ngefundenen Eintrag die Entscheidung mit Grund. Die Läufe folgen aufeinander und\nlassen sich über die Schnittstelle starten, ansehen und abbrechen. Neue Folgen\nkommen sofort in die Warteschlange, nicht erst am Ende des Laufs.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: Abo-Läufe überholen sich nicht (#241)\n\nEin Lauf stellt sich gleich beim Start an, nicht erst in seinem eigenen\nTask. Sonst konnte ein später gestartetes Abo zuerst drankommen.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-25T11:13:06Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.63.zip",
-                "checksum": "e3d32a1584879fa36a3136f88b39722f",
                 "targetAbi": "12.0.0.0"
             }
         ],
