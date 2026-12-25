@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.61",
+                "changelog": "feat: Fassungen und Untertitel direkt bei arte abfragen (#241) (#355)\n\nMediathekView hat für jede Sprache einer arte-Sendung einen anderen Titel,\neine Suche findet sie also oft nicht alle. Mit der Programmnummer eines Treffers\nfragt das Plugin jetzt arte nach allen Fassungen und nimmt diese statt der\nEinträge aus MediathekView: mit echter Originalsprache und ohne\neingebrannte Untertitel. Dazu kommen die Untertiteldateien, auch Forced\nund für Hörgeschädigte. Antwortet arte nicht, warten die Sendungen auf den\nnächsten Lauf. Bei neuen Abos an, bestehende bleiben unverändert.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-25T09:28:33Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.61.zip",
+                "checksum": "6080f82aa3d0c24c7675361d1f69cab7",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.60",
                 "changelog": "fix: Sprachfassungen von arte richtig zuordnen (#241) (#349)\n\nMediathekView führt jede Sprache einer arte-Sendung als eigenen Eintrag mit\neigenem Titel. Alles ohne \"(Originalversion)\" galt als deutsch, auch die\nfranzösische Fassung, das Original kam einmal je Sprachseite, und viele\nTonspuren hießen anders als das Video, sodass Jellyfin sie nicht fand.\n\nDie Adresse des Videos nennt die Sprache von Ton und Untertitel, und die\nProgrammnummer in der Seitenadresse ist in allen Sprachen gleich. Damit\ngehören die Fassungen jetzt zusammen und heißen wie die deutsche. Das Bild\nkommt von der deutschen Fassung, ohne sie von der am besten passenden. Hat\neine Sprache einen eigenen Schnitt, kommt sie als ganzes Video.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-24T23:30:27Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-24T17:10:33Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.57.zip",
                 "checksum": "e001601428912503c77a5904521f6bab",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.56",
-                "changelog": "fix: Suche hört an der Grenze von MediathekView auf (#241) (#351)\n\nMediathekView antwortet mit einem Fehler, sobald eine Seite über den\n10.000. Eintrag hinausgeht. Passte die Seitengröße nicht genau hinein,\nschlug die letzte Seite fehl und ihre Einträge fehlten. Sie wird jetzt\ngekürzt.\n\nMehr als 1000 Einträge schickt MediathekView nie auf einmal. Mit einer\nälteren, größeren Einstellung wurde trotzdem weitergeblättert, als wären\nalle gekommen. Jetzt gilt höchstens 1000.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-24T17:09:21Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.56.zip",
-                "checksum": "c6c45551590c7956b8e93eaf603ea6a6",
                 "targetAbi": "12.0.0.0"
             }
         ],
