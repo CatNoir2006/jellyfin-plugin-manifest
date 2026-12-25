@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.66",
+                "changelog": "fix: Playlists von arte in der richtigen Auflösung (#241) (#362)\n\nEine Playlist von arte hat 432p, 720p und 1080p. Der Download nimmt jetzt\ndie Auflösung, die im Abo erlaubt ist, und beim Messen zählen alle. Im\nvirtuellen Kanal wandelt Jellyfin nicht mehr die kleinste um.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-25T20:57:23Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.66.zip",
+                "checksum": "7daa7ec3167871565ab1dba9e36807c3",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.65",
                 "changelog": "feat: Sprache vorhandener Dateien aus der Datei lesen (#241) (#360)\n\nEin Video ohne Sprachkürzel im Namen muss bei arte nicht deutsch sein,\nes kann jede Sprache haben, die zuerst da war. Das Plugin liest sie jetzt\naus den Metadaten, die es selbst in die Datei schreibt.\n\n- Erscheint später eine deutsche Fassung, kommt nur ihr Ton dazu:\n  \"Titel.deu.default.mka\". Passt er nicht zum vorhandenen Video (andere\n  Länge, andere Sendung), kommt das ganze Video.\n- Maßgeblich ist immer das Video, das schon da ist, auch für alle\n  weiteren Sprachen.\n- Lässt sich eine Datei gerade nicht lesen, wartet die Sendung auf den\n  nächsten Lauf, statt still als geladen zu gelten.\n- Auch Tonspuren enthalten jetzt die Metadaten, und das Plugin trägt die\n  Sprache selbst in das Video ein.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-25T14:09:11Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-25T10:27:06Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.62.zip",
                 "checksum": "10ee9f9daa4ce5557e0b0fd4bda25702",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.61",
-                "changelog": "feat: Fassungen und Untertitel direkt bei arte abfragen (#241) (#355)\n\nMediathekView hat für jede Sprache einer arte-Sendung einen anderen Titel,\neine Suche findet sie also oft nicht alle. Mit der Programmnummer eines Treffers\nfragt das Plugin jetzt arte nach allen Fassungen und nimmt diese statt der\nEinträge aus MediathekView: mit echter Originalsprache und ohne\neingebrannte Untertitel. Dazu kommen die Untertiteldateien, auch Forced\nund für Hörgeschädigte. Antwortet arte nicht, warten die Sendungen auf den\nnächsten Lauf. Bei neuen Abos an, bestehende bleiben unverändert.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-25T09:28:33Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.61.zip",
-                "checksum": "6080f82aa3d0c24c7675361d1f69cab7",
                 "targetAbi": "12.0.0.0"
             }
         ],
