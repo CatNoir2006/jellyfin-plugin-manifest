@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.62",
+                "changelog": "refactor: Verlauf nach Folge, Fassung und Datei speichern (#241) (#356)\n\n* refactor: Verlauf nach Folge, Fassung und Datei speichern (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* revert: Projektdatei bleibt, wie sie war (#241)\n\nDie EF-Core-Pakete bleiben ausgeschlossen, sonst gibt es in Jellyfin zur\nLaufzeit Probleme. Für eine neue Migration wird die Datei nur kurz\ngeändert, das steht jetzt in der AGENTS.md.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-25T10:27:06Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.62.zip",
+                "checksum": "10ee9f9daa4ce5557e0b0fd4bda25702",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.61",
                 "changelog": "feat: Fassungen und Untertitel direkt bei arte abfragen (#241) (#355)\n\nMediathekView hat für jede Sprache einer arte-Sendung einen anderen Titel,\neine Suche findet sie also oft nicht alle. Mit der Programmnummer eines Treffers\nfragt das Plugin jetzt arte nach allen Fassungen und nimmt diese statt der\nEinträge aus MediathekView: mit echter Originalsprache und ohne\neingebrannte Untertitel. Dazu kommen die Untertiteldateien, auch Forced\nund für Hörgeschädigte. Antwortet arte nicht, warten die Sendungen auf den\nnächsten Lauf. Bei neuen Abos an, bestehende bleiben unverändert.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-25T09:28:33Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-24T17:50:41Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.58.zip",
                 "checksum": "8ed44f08fb892184c9ba9611728a162b",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.57",
-                "changelog": "test: zurückgesetzter Verlauf bleibt beim Abo-Lauf leer (#241) (#352)\n\nSetzt jemand während des Laufs den Verlauf eines Abos zurück, das nichts\nNeues gefunden hat, darf der Lauf den alten Zeitpunkt nicht\nwiederherstellen. Der Code machte das schon richtig, geprüft hat es\nbisher kein Test.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-24T17:10:33Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.57.zip",
-                "checksum": "e001601428912503c77a5904521f6bab",
                 "targetAbi": "12.0.0.0"
             }
         ],
