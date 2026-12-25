@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.63",
+                "changelog": "feat: Abo-Läufe mit Fortschritt und Protokoll (#241) (#357)\n\n* feat: Abo-Läufe mit Fortschritt und Protokoll (#241)\n\nEin Abo-Lauf ist jetzt ein eigenes Objekt: Zustand, Fortschritt und zu jedem\ngefundenen Eintrag die Entscheidung mit Grund. Die Läufe folgen aufeinander und\nlassen sich über die Schnittstelle starten, ansehen und abbrechen. Neue Folgen\nkommen sofort in die Warteschlange, nicht erst am Ende des Laufs.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: Abo-Läufe überholen sich nicht (#241)\n\nEin Lauf stellt sich gleich beim Start an, nicht erst in seinem eigenen\nTask. Sonst konnte ein später gestartetes Abo zuerst drankommen.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-25T11:13:06Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.63.zip",
+                "checksum": "e3d32a1584879fa36a3136f88b39722f",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.62",
                 "changelog": "refactor: Verlauf nach Folge, Fassung und Datei speichern (#241) (#356)\n\n* refactor: Verlauf nach Folge, Fassung und Datei speichern (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* revert: Projektdatei bleibt, wie sie war (#241)\n\nDie EF-Core-Pakete bleiben ausgeschlossen, sonst gibt es in Jellyfin zur\nLaufzeit Probleme. Für eine neue Migration wird die Datei nur kurz\ngeändert, das steht jetzt in der AGENTS.md.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-25T10:27:06Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-24T17:53:16Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.59.zip",
                 "checksum": "f2ced36108367b03154bb7ea36369362",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.58",
-                "changelog": "fix: Der Ton im Video startet auch bei SRF (#241) (#354)\n\nSRF markiert die Tonspur seiner Streams nicht als Standard. Jellyfin\nnahm dann immer die zusätzliche Tonspur, auch die Audiodeskription.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-24T17:50:41Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.58.zip",
-                "checksum": "8ed44f08fb892184c9ba9611728a162b",
                 "targetAbi": "12.0.0.0"
             }
         ],
