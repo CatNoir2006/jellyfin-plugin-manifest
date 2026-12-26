@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.70",
+                "changelog": "fix: Abo-Läufe besser ablesen (#241) (#369)\n\n- Der Fortschritt geht weiter, solange arte gefragt wird.\n- Das laufende Abo steht oben, dann die wartenden in ihrer Reihenfolge.\n- Im Protokoll steht zuerst, was neu ist.\n- Ein offenes Protokoll lädt nur noch die neuen Einträge nach.\n- In der Abo-Verwaltung passen die Knöpfe auch am Handy in die Karte.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-26T00:35:17Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.70.zip",
+                "checksum": "4a1d11cf5f79a16e4fe1fdc22f462d98",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.69",
                 "changelog": "fix: Sendungen mit gleichem Titel nicht mehr verwechseln (#241) (#368)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-26T00:04:36Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-25T20:57:23Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.66.zip",
                 "checksum": "7daa7ec3167871565ab1dba9e36807c3",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.65",
-                "changelog": "feat: Sprache vorhandener Dateien aus der Datei lesen (#241) (#360)\n\nEin Video ohne Sprachkürzel im Namen muss bei arte nicht deutsch sein,\nes kann jede Sprache haben, die zuerst da war. Das Plugin liest sie jetzt\naus den Metadaten, die es selbst in die Datei schreibt.\n\n- Erscheint später eine deutsche Fassung, kommt nur ihr Ton dazu:\n  \"Titel.deu.default.mka\". Passt er nicht zum vorhandenen Video (andere\n  Länge, andere Sendung), kommt das ganze Video.\n- Maßgeblich ist immer das Video, das schon da ist, auch für alle\n  weiteren Sprachen.\n- Lässt sich eine Datei gerade nicht lesen, wartet die Sendung auf den\n  nächsten Lauf, statt still als geladen zu gelten.\n- Auch Tonspuren enthalten jetzt die Metadaten, und das Plugin trägt die\n  Sprache selbst in das Video ein.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-25T14:09:11Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.65.zip",
-                "checksum": "b5e2f9c5c6b94cf87adcf83181281699",
                 "targetAbi": "12.0.0.0"
             }
         ],
