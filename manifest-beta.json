@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.71",
+                "changelog": "fix: Sprache von arte-Einträgen ohne Kürzel aus der Playlist lesen (#241) (#371)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-26T00:36:22Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.71.zip",
+                "checksum": "ad6b625a97234bcb0dceace6f7adb53d",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.70",
                 "changelog": "fix: Abo-Läufe besser ablesen (#241) (#369)\n\n- Der Fortschritt geht weiter, solange arte gefragt wird.\n- Das laufende Abo steht oben, dann die wartenden in ihrer Reihenfolge.\n- Im Protokoll steht zuerst, was neu ist.\n- Ein offenes Protokoll lädt nur noch die neuen Einträge nach.\n- In der Abo-Verwaltung passen die Knöpfe auch am Handy in die Karte.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-26T00:35:17Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-25T20:58:25Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.67.zip",
                 "checksum": "9c81f34cd20797cab27d9340d9b0ac63",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.66",
-                "changelog": "fix: Playlists von arte in der richtigen Auflösung (#241) (#362)\n\nEine Playlist von arte hat 432p, 720p und 1080p. Der Download nimmt jetzt\ndie Auflösung, die im Abo erlaubt ist, und beim Messen zählen alle. Im\nvirtuellen Kanal wandelt Jellyfin nicht mehr die kleinste um.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-25T20:57:23Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.66.zip",
-                "checksum": "7daa7ec3167871565ab1dba9e36807c3",
                 "targetAbi": "12.0.0.0"
             }
         ],
