@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.77",
+                "changelog": "feat: Fassungen beim ZDF abfragen (#241) (#378)\n\nEin Treffer reicht für das normale Video, den Originalton mit seiner\nSprache und die Audiodeskription. ARD und ZDF teilen sich das Ersetzen\nder Einträge. Hinweise nennen die Uhrzeit, ab der das ZDF Sendungen mit\nAltersfreigabe zeigt.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-26T16:23:41Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.77.zip",
+                "checksum": "02fe312a62be7a0fe269862a006f4339",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.76",
                 "changelog": "feat: Staffel und Folge bei KiKA abfragen (#241) (#377)\n\nKiKA zählt die Folgen der meisten Serien über alle Staffeln hinweg. Das\nAbo rechnet die Nummer um, aber nur, wenn sicher ist, wie viele Folgen\nvor der Staffel kamen: \"149. Böller-Alarm\" wird S12E06.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-26T14:46:07Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-26T01:15:10Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.73.zip",
                 "checksum": "f6f048ca7f0e91911a51bf8d7683a242",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.72",
-                "changelog": "fix: arte-Sendungen ab 16 und die restlichen Review-Punkte (#241) (#373)\n\n- Sendungen, die arte nur von 22 bis 6 Uhr freigibt, überspringt ein Abo\n  tagsüber und weist darauf hin. Je Abo abschaltbar.\n- Der virtuelle Kanal wartet höchstens 5 Sekunden auf arte.\n- Ist arte überlastet (HTTP 429), fragt das Plugin erst später wieder.\n- Eine fehlgeschlagene Sicherung der Datenbank steht als Fehler im Log,\n  die README beschreibt den Weg zurück.\n- Vorhandene Tonspuren kommen nicht noch einmal als ganzes Video.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-26T01:13:35Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.72.zip",
-                "checksum": "74cbcd6406eaf88b4a96c19c5ab0896f",
                 "targetAbi": "12.0.0.0"
             }
         ],
