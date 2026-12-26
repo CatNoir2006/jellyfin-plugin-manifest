@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.72",
+                "changelog": "fix: arte-Sendungen ab 16 und die restlichen Review-Punkte (#241) (#373)\n\n- Sendungen, die arte nur von 22 bis 6 Uhr freigibt, überspringt ein Abo\n  tagsüber und weist darauf hin. Je Abo abschaltbar.\n- Der virtuelle Kanal wartet höchstens 5 Sekunden auf arte.\n- Ist arte überlastet (HTTP 429), fragt das Plugin erst später wieder.\n- Eine fehlgeschlagene Sicherung der Datenbank steht als Fehler im Log,\n  die README beschreibt den Weg zurück.\n- Vorhandene Tonspuren kommen nicht noch einmal als ganzes Video.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-26T01:13:35Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.72.zip",
+                "checksum": "74cbcd6406eaf88b4a96c19c5ab0896f",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.71",
                 "changelog": "fix: Sprache von arte-Einträgen ohne Kürzel aus der Playlist lesen (#241) (#371)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-26T00:36:22Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-25T23:31:25Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.68.zip",
                 "checksum": "13bbe726e81a8819209d9013c8ea3e1d",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.67",
-                "changelog": "fix: Downloads nach Folge zusammenfassen (#363) (#364)\n\n* fix: Downloads nach Folge zusammenfassen (#241)\n\nAlle Folgen einer Serie können denselben Titel haben. In der Download-Liste,\nim Verlauf und im Protokoll der Abo-Läufe steht jetzt die Folgennummer\ndabei. Die Download-Liste zeigt eine Zeile je Folge mit allen Sprachen, und\nein neuer Versuch ersetzt den alten.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: Fassungen aller Sender stehen unter ihrer Folge (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-25T20:58:25Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.67.zip",
-                "checksum": "9c81f34cd20797cab27d9340d9b0ac63",
                 "targetAbi": "12.0.0.0"
             }
         ],
