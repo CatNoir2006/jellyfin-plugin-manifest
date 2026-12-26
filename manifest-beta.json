@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.76",
+                "changelog": "feat: Staffel und Folge bei KiKA abfragen (#241) (#377)\n\nKiKA zählt die Folgen der meisten Serien über alle Staffeln hinweg. Das\nAbo rechnet die Nummer um, aber nur, wenn sicher ist, wie viele Folgen\nvor der Staffel kamen: \"149. Böller-Alarm\" wird S12E06.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-26T14:46:07Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.76.zip",
+                "checksum": "8541c58b024cf290769076e2fa0bb77e",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.75",
                 "changelog": "feat: Fassungen und Typ bei der ARD abfragen (#241) (#376)\n\n* feat: Fassungen und Typ bei der ARD abfragen (#241)\n\nEin Treffer reicht für alle Fassungen einer Sendung, Originale bekommen\nihre Sprache, und Trailer, Bonusmaterial und Filme werden erkannt. Das\nZwischenspeichern und Warten teilen sich arte und ARD.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* feat: Staffel bei ARD-Serien mit nur einer Staffel (#241)\n\nDie Titel nennen sie dann oft nicht: \"Folge 6: Verloren\" wird S01E06.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-26T10:47:53Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-26T01:13:35Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.72.zip",
                 "checksum": "74cbcd6406eaf88b4a96c19c5ab0896f",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.71",
-                "changelog": "fix: Sprache von arte-Einträgen ohne Kürzel aus der Playlist lesen (#241) (#371)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-26T00:36:22Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.71.zip",
-                "checksum": "ad6b625a97234bcb0dceace6f7adb53d",
                 "targetAbi": "12.0.0.0"
             }
         ],
