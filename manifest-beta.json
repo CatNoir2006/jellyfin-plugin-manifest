@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.75",
+                "changelog": "feat: Fassungen und Typ bei der ARD abfragen (#241) (#376)\n\n* feat: Fassungen und Typ bei der ARD abfragen (#241)\n\nEin Treffer reicht für alle Fassungen einer Sendung, Originale bekommen\nihre Sprache, und Trailer, Bonusmaterial und Filme werden erkannt. Das\nZwischenspeichern und Warten teilen sich arte und ARD.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* feat: Staffel bei ARD-Serien mit nur einer Staffel (#241)\n\nDie Titel nennen sie dann oft nicht: \"Folge 6: Verloren\" wird S01E06.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-26T10:47:53Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.75.zip",
+                "checksum": "917c1669ef2f5b98d73951f8a78ed3d6",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.74",
                 "changelog": "refactor: Abfragen der Sender in ein eigenes Projekt (#241) (#375)\n\nDer arte-Client und das Auswerten der arte-Adressen ziehen nach\nBroadcasters.Api um. Am Verhalten ändert sich nichts.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-26T10:12:30Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-26T00:36:22Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.71.zip",
                 "checksum": "ad6b625a97234bcb0dceace6f7adb53d",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.70",
-                "changelog": "fix: Abo-Läufe besser ablesen (#241) (#369)\n\n- Der Fortschritt geht weiter, solange arte gefragt wird.\n- Das laufende Abo steht oben, dann die wartenden in ihrer Reihenfolge.\n- Im Protokoll steht zuerst, was neu ist.\n- Ein offenes Protokoll lädt nur noch die neuen Einträge nach.\n- In der Abo-Verwaltung passen die Knöpfe auch am Handy in die Karte.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-26T00:35:17Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.70.zip",
-                "checksum": "4a1d11cf5f79a16e4fe1fdc22f462d98",
                 "targetAbi": "12.0.0.0"
             }
         ],
