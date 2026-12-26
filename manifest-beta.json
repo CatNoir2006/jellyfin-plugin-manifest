@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.69",
+                "changelog": "fix: Sendungen mit gleichem Titel nicht mehr verwechseln (#241) (#368)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-26T00:04:36Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.69.zip",
+                "checksum": "30726c61c6ff1e5ed4cf84f9bc698aef",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.68",
                 "changelog": "fix: Spätere arte-Sprachen richten sich nach dem vorhandenen Video (#365) (#366)\n\n* fix: Spätere arte-Sprachen richten sich nach dem vorhandenen Video (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: Der deutsche Titel zählt, sobald arte ihn nennt (#241)\n\nDie deutsche Seite gibt es oft Tage vor dem deutschen Video. Hieß das\nerste Video wie auf der französischen Seite, kam später das ganze Video\nnoch einmal statt nur der Ton.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* test: Abos stehen fest, bevor der erste Lauf sie liest (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-25T23:31:25Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-25T14:09:11Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.65.zip",
                 "checksum": "b5e2f9c5c6b94cf87adcf83181281699",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.64",
-                "changelog": "feat: Abo-Läufe in der Oberfläche anzeigen (#241) (#358)\n\n* feat: Abo-Läufe in der Oberfläche anzeigen (#241)\n\nNeuer Tab mit Fortschritt, Ergebnis und Protokoll der letzten Läufe. In der\nAbo-Verwaltung steht, wie der letzte Lauf ausging, \"Jetzt verarbeiten\" läuft im\nHintergrund, und der Abo-Test nennt die Gründe für alles, was fehlt.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* test: Test der letzten Läufe hängt nicht mehr von der Sprache ab (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-25T12:32:23Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.64.zip",
-                "checksum": "085d48dceb0657a90c19acbe5756ca66",
                 "targetAbi": "12.0.0.0"
             }
         ],
