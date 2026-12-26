@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.73",
+                "changelog": "feat: Abo-Läufe mit einer Zeile je Folge und in der Datenbank (#241) (#374)\n\n* fix: Beendete Läufe geben ihr Abbruchsignal erst frei, wenn es alle kennen (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* feat: Protokoll der Abo-Läufe nach Folge zusammenfassen (#241)\n\n- Jede Folge hat eine Zeile, die Fassungen mit ihren Gründen liegen darunter.\n- Auch die Zahlen zählen Folgen: \"12 neu\" statt \"36 neu\".\n- Audiodeskription und Gebärdensprache anderer Sender gehören dazu, wenn sie\n  mit demselben Titel zur selben Zeit liefen.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* feat: Abo-Läufe in der Datenbank speichern (#241)\n\n- Die Läufe bleiben 90 Tage stehen, auch nach einem Neustart von Jellyfin.\n- Nur der letzte vollständige Lauf eines Abos behält das ganze Protokoll,\n  ältere Läufe Neues, Fehler und Wartendes, dazu die Zahlen.\n- Im Tab \"Abo-Läufe\" wählt man den Lauf aus einer Liste.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-26T01:15:10Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.73.zip",
+                "checksum": "f6f048ca7f0e91911a51bf8d7683a242",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.72",
                 "changelog": "fix: arte-Sendungen ab 16 und die restlichen Review-Punkte (#241) (#373)\n\n- Sendungen, die arte nur von 22 bis 6 Uhr freigibt, überspringt ein Abo\n  tagsüber und weist darauf hin. Je Abo abschaltbar.\n- Der virtuelle Kanal wartet höchstens 5 Sekunden auf arte.\n- Ist arte überlastet (HTTP 429), fragt das Plugin erst später wieder.\n- Eine fehlgeschlagene Sicherung der Datenbank steht als Fehler im Log,\n  die README beschreibt den Weg zurück.\n- Vorhandene Tonspuren kommen nicht noch einmal als ganzes Video.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-26T01:13:35Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-26T00:04:36Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.69.zip",
                 "checksum": "30726c61c6ff1e5ed4cf84f9bc698aef",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.68",
-                "changelog": "fix: Spätere arte-Sprachen richten sich nach dem vorhandenen Video (#365) (#366)\n\n* fix: Spätere arte-Sprachen richten sich nach dem vorhandenen Video (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* fix: Der deutsche Titel zählt, sobald arte ihn nennt (#241)\n\nDie deutsche Seite gibt es oft Tage vor dem deutschen Video. Hieß das\nerste Video wie auf der französischen Seite, kam später das ganze Video\nnoch einmal statt nur der Ton.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n* test: Abos stehen fest, bevor der erste Lauf sie liest (#241)\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-25T23:31:25Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.68.zip",
-                "checksum": "13bbe726e81a8819209d9013c8ea3e1d",
                 "targetAbi": "12.0.0.0"
             }
         ],
