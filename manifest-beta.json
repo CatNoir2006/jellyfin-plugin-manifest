@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.85",
+                "changelog": "fix: Einstellung für unbekannten Speicherplatz gilt für Videos und Untertitel (#392)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-27T15:42:36Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.85.zip",
+                "checksum": "3d6a3e163211a39ddf24537a5ec6ee82",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.84",
                 "changelog": "fix: Untertitel-Downloads abbrechen, wenn der Server nichts mehr sendet (#390)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-27T15:39:38Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-27T15:34:33Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.81.zip",
                 "checksum": "f14eca43d5f0c8424e1311d9f4d7a012",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.80",
-                "changelog": "feat: 4K beim ZDF über die eingestellte Auflösung laden (#241) (#382)\n\nMit „Fassungen beim ZDF abfragen“ kennt das Abo auch die 4K-Fassung (HEVC, HDR). Ob sie geladen wird, entscheidet die\nvorhandene maximale Auflösung.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-26T21:32:02Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.80.zip",
-                "checksum": "37809ccc1f8a6aaebe9550ce7a14d238",
                 "targetAbi": "12.0.0.0"
             }
         ],
