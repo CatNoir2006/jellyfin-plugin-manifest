@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.89",
+                "changelog": "fix: Sprachkürzel wie „(nld)“ im Titel erkennen (#400)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-27T16:02:27Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.89.zip",
+                "checksum": "dc899738f2fc223e9c178747138fafdd",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.88",
                 "changelog": "fix: TTML-Untertitel der Originalfassung nicht als .vtt speichern (#398)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-27T16:01:14Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-27T15:42:36Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.85.zip",
                 "checksum": "3d6a3e163211a39ddf24537a5ec6ee82",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.84",
-                "changelog": "fix: Untertitel-Downloads abbrechen, wenn der Server nichts mehr sendet (#390)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-27T15:39:38Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.84.zip",
-                "checksum": "1d81b5248c877b025350ebce4fae30e4",
                 "targetAbi": "12.0.0.0"
             }
         ],
