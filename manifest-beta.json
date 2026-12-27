@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.92",
+                "changelog": "fix: Kleine Punkte aus dem Review seit v0.8.5.0 (#241) (#404)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-27T16:10:40Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.92.zip",
+                "checksum": "9c294250fdbba183b0621845415a1456",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.91",
                 "changelog": "feat: Originalfassungen ohne deutsche Fassung mit Bild speichern (#241) (#403)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-27T16:06:24Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-27T16:01:14Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.88.zip",
                 "checksum": "64bc49cea8416a00f75dc30f4d20344c",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.87",
-                "changelog": "fix: Senderausfall auch nach einem Neustart weiterzählen (#396)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-27T15:58:30Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.87.zip",
-                "checksum": "2af839186dd3b35cd7d927be603176f1",
                 "targetAbi": "12.0.0.0"
             }
         ],
