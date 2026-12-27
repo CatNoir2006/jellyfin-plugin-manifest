@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.91",
+                "changelog": "feat: Originalfassungen ohne deutsche Fassung mit Bild speichern (#241) (#403)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-27T16:06:24Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.91.zip",
+                "checksum": "b7d7ff3fb8d9a73351788fa5d6167a90",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.90",
                 "changelog": "fix: Videos im virtuellen Kanal auch nach einem Neustart abspielen (#402)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-27T16:04:40Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-27T15:58:30Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.87.zip",
                 "checksum": "2af839186dd3b35cd7d927be603176f1",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.86",
-                "changelog": "fix: Doppelt gelisteter Eintrag springt ein, wenn der erste nicht lädt (#394)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-27T15:47:03Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.86.zip",
-                "checksum": "95bd8632407c550ae46afda29fc931a9",
                 "targetAbi": "12.0.0.0"
             }
         ],
