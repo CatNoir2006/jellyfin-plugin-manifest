@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.83",
+                "changelog": "fix: Halb verschobene Dateien nicht unter dem endgültigen Namen liegen lassen (#388)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-27T15:38:31Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.83.zip",
+                "checksum": "ffe82b85f34bb97bb114838e42dc8e15",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.82",
                 "changelog": "fix: Einstellungen nicht mit leeren Feldern überschreiben, wenn das Laden scheitert (#386)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-27T15:36:16Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-26T21:30:36Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.79.zip",
                 "checksum": "df23c00900bf06a064363acb4335feb6",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.78",
-                "changelog": "feat: Bilder der Sender als Bildquelle für Jellyfin (#241) (#379)\n\nPoster, Hintergründe, Vorschaubilder und Logos von arte, ARD, ZDF und\nKiKA für Folge, Film, Staffel, Serie und Extras. Jellyfin schaltet sie\nje Bibliothek ein, die höchste Auflösung ist einstellbar.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-26T17:52:06Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.78.zip",
-                "checksum": "3c0a3e7f0a88ce1eb9d08f205c72d2f9",
                 "targetAbi": "12.0.0.0"
             }
         ],
