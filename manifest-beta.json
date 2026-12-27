@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.88",
+                "changelog": "fix: TTML-Untertitel der Originalfassung nicht als .vtt speichern (#398)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-27T16:01:14Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.88.zip",
+                "checksum": "64bc49cea8416a00f75dc30f4d20344c",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.87",
                 "changelog": "fix: Senderausfall auch nach einem Neustart weiterzählen (#396)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-27T15:58:30Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-27T15:39:38Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.84.zip",
                 "checksum": "1d81b5248c877b025350ebce4fae30e4",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.83",
-                "changelog": "fix: Halb verschobene Dateien nicht unter dem endgültigen Namen liegen lassen (#388)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-27T15:38:31Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.83.zip",
-                "checksum": "ffe82b85f34bb97bb114838e42dc8e15",
                 "targetAbi": "12.0.0.0"
             }
         ],
