@@ -3,6 +3,14 @@
         "guid": "a31b415a-5264-419d-b152-8c8192a54994",
         "versions": [
             {
+                "version": "0.8.5.81",
+                "changelog": "fix: Eingaben im Abo-Editor behalten, wenn ein Lauf endet (#384)\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+                "timestamp": "2026-12-27T15:34:33Z",
+                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.81.zip",
+                "checksum": "f14eca43d5f0c8424e1311d9f4d7a012",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.8.5.80",
                 "changelog": "feat: 4K beim ZDF über die eingestellte Auflösung laden (#241) (#382)\n\nMit „Fassungen beim ZDF abfragen“ kennt das Abo auch die 4K-Fassung (HEVC, HDR). Ob sie geladen wird, entscheidet die\nvorhandene maximale Auflösung.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
                 "timestamp": "2026-12-26T21:32:02Z",
@@ -32,14 +40,6 @@
                 "timestamp": "2026-12-26T16:23:41Z",
                 "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.77.zip",
                 "checksum": "02fe312a62be7a0fe269862a006f4339",
-                "targetAbi": "12.0.0.0"
-            },
-            {
-                "version": "0.8.5.76",
-                "changelog": "feat: Staffel und Folge bei KiKA abfragen (#241) (#377)\n\nKiKA zählt die Folgen der meisten Serien über alle Staffeln hinweg. Das\nAbo rechnet die Nummer um, aber nur, wenn sicher ist, wie viele Folgen\nvor der Staffel kamen: \"149. Böller-Alarm\" wird S12E06.\n\n\nClaude-Session: https://claude.ai/code/session_01Bn5r8NkMUSvKqrCeNYpEyK\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
-                "timestamp": "2026-12-26T14:46:07Z",
-                "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/beta/mediathek-downloader_0.8.5.76.zip",
-                "checksum": "8541c58b024cf290769076e2fa0bb77e",
                 "targetAbi": "12.0.0.0"
             }
         ],
